@@ -303,12 +303,30 @@ cluster:
   # / postgis / timescale tags are published for it. 16/17 stay on AGE 1.6.0, the
   # newest release published for those majors.
   #
-  # AGE has no in-place upgrade: `ALTER EXTENSION age UPDATE` fails with "no update
-  # path", and a database created with an older AGE keeps its old catalog when the
-  # pods move to a newer image — every cypher read then fails with "type with OID 0
-  # does not exist" while writes still land, so it breaks quietly. An EXISTING
-  # cluster moving to these tags therefore needs a fresh database (backup +
-  # restore), not a rolling image change. See README.md, "Moving to AGE 1.8.0".
+  # An EXISTING database can be moved to AGE 1.8.0 in place (since
+  # konnektr-io/cnpg-age-containers#6): the images ship AGE's update-path scripts
+  # (`age--1.6.0--1.7.0.sql`, `age--1.7.0--1.8.0.sql`), so `ALTER EXTENSION age
+  # UPDATE TO '1.8.0'` works after the PostgreSQL major upgrade. It is a sequence,
+  # not a rolling image change — the extension must be prepared first and its OIDs
+  # remapped after, per database:
+  #
+  #   1. on the PG16 cluster, before `version.postgresql` changes:
+  #        SELECT ag_catalog.age_prepare_pg_upgrade();   -- helper from the 18 image
+  #        -- then DROP the helper again, see below
+  #   2. CloudNativePG runs pg_upgrade when `version.postgresql` becomes "18";
+  #   3. on the new cluster: ALTER EXTENSION age UPDATE TO '1.8.0';
+  #      SELECT ag_catalog.age_finish_pg_upgrade();
+  #
+  # Skipping step 1 still "works" — the update succeeds and leaves stale namespace
+  # OIDs that only fail on the next cypher read. The exact SQL, the drop-before-ALTER
+  # trap and the failure modes are in README.md, "Moving an existing cluster to
+  # AGE 1.8.0".
+  #
+  # Every entry is a tag, not a digest, so an image rebuild (base CVE refresh) is
+  # picked up on the next pod roll. To freeze an exact build, append that build's
+  # immutable `-<sha7>` tag (`age-pgvector:18-1.8.0-standard-trixie-<sha7>`, published
+  # by the image repo) or pin a digest through `cluster.cluster.imageName` with
+  # `imageCatalog.images: []`.
   #
   # The bare `age` image is not offered: it has the same content as `age-pgvector`
   # (pgvector comes from the CloudNativePG base image, so nothing installs it per
