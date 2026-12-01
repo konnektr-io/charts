@@ -165,8 +165,11 @@ hook already did it (`1.8.0`), only the `finish` call is left.
 Caveats worth reading before a batch:
 
 - the database must be at **AGE 1.6.0** to cross to 1.8.0 in one hop; a 1.5.0 database
-  has to step through the PG16/1.6.0 image first (`ALTER EXTENSION age UPDATE TO '1.6.0'`,
-  which that image now supports — it ships `age--1.5.0--1.6.0.sql`);
+  has to step through a PG16/1.6.0 image that actually ships `age--1.5.0--1.6.0.sql` (the
+  rebuilt `16-1.6.0-standard-trixie`, e.g. `…-6a4f645`) and run
+  `ALTER EXTENSION age UPDATE TO '1.6.0'` there. A cluster still running a pre-fix
+  `16-1.6.0-standard-trixie` digest carries no such delta, so move it onto the rebuilt image
+  first — otherwise that step has no path either;
 - prepare **before** the major upgrade. `ALTER EXTENSION age UPDATE` on an unprepared
   cluster now succeeds where it used to error, leaving a 1.8.0 catalog with stale
   namespace OIDs — the failure only appears on the next cypher read;
@@ -179,7 +182,16 @@ Caveats worth reading before a batch:
   snippet above and call `SELECT ag_catalog.age_revert_pg_upgrade_changes();`;
 - this prevents the breakage, it does not repair it. A cluster that already lost its
   reads by moving onto a newer image **without** preparing is a restore, not a
-  late `prepare` + `finish`.
+  late `prepare` + `finish`;
+- keep **both** majors in `imageCatalog.images` while a migration is in flight, and change
+  only `version.postgresql`. Reverting that one value is the rollback: CloudNativePG deletes
+  the upgrade job and restarts the cluster on the image recorded in its status
+  (`status.pgDataImageInfo.image`), so the revert itself does not need the catalog — but after
+  it the cluster asks for the source major again, and the chart fails the render when the
+  selected major has no catalog entry;
+- pin the target image for a rollout that has to be reviewable: use the row's immutable
+  `<tag>-<short-sha>` form, or a digest through `imageName`. The canonical tags are re-pushed
+  by every build, so two clusters can otherwise claim the same tag and run different images.
 
 A new cluster still needs none of this: `version.postgresql: "18"` creates AGE 1.8.0
 directly, and `CREATE EXTENSION age` is always the version the image ships.
