@@ -103,9 +103,10 @@ else
   ok "no bare age image in the catalog"
 fi
 
-# The PostgreSQL 18 entry is the image this release is meant to run. An AGE bump is
-# a deliberate act — existing clusters need a fresh database for it (README,
-# "Moving to AGE 1.8.0") — so pin it here rather than letting a revert through.
+# The PostgreSQL 18 entry is the image this release is meant to run. An AGE bump is a
+# deliberate act — existing clusters move through the prepare → pg_upgrade → ALTER →
+# finish sequence in README, "Moving an existing cluster to AGE 1.8.0" — so pin it
+# here rather than letting a revert through.
 pg18="$(printf '%s\n' "$rows" | awk '$1 == 18 { print $2 }')"
 want18="ghcr.io/konnektr-io/age-pgvector:18-1.8.0-standard-trixie"
 if [[ "$pg18" == "$want18" ]]; then
@@ -156,6 +157,34 @@ elif ! awk '/postgis/ && !/EXCEPTION WHEN OTHERS/ { found = 1 } END { exit !foun
   ok "postgis is created defensively (guarded, so it is skipped on images without it)"
 else
   bad "an unguarded postgis statement is in the SQL list: that fails the bootstrap of the default age-pgvector image"
+fi
+
+echo "== the AGE upgrade path is documented, and stays true"
+# Guards the doc-drift in konnektr-io/cnpg-age-containers#6: for months the README told
+# operators an AGE release change is a backup-and-restore, because the images shipped no
+# update path. They do now, and the documented sequence (prepare → pg_upgrade → ALTER →
+# finish) is what makes an in-place move work — a doc that regresses to "no in-place
+# upgrade" would send someone into a needless rebuild.
+readme="$CHART_DIR/README.md"
+values="$CHART_DIR/values.yaml"
+for token in 'age_prepare_pg_upgrade()' 'age_finish_pg_upgrade()' 'age--1.7.0--1.8.0.sql'; do
+  if grep -qF -- "$token" "$readme"; then
+    ok "README documents: $token"
+  else
+    bad "README no longer documents $token (the in-place AGE upgrade path)"
+  fi
+done
+for stale in 'backup-and-restore onto a fresh cluster' 'AGE has no in-place upgrade' 'AGE ships no upgrade script'; do
+  if grep -qF -- "$stale" "$readme" "$values"; then
+    bad "README/values still claim '$stale' — the images ship the update path since cnpg-age-containers#6"
+  else
+    ok "no stale claim: '$stale'"
+  fi
+done
+if grep -qF -- 'age--1.6.0--1.7.0.sql' "$values"; then
+  ok "values.yaml names the shipped update-path scripts"
+else
+  bad "values.yaml does not mention the AGE update-path scripts the images ship"
 fi
 
 echo "== no catalog without a chart-managed cluster"
