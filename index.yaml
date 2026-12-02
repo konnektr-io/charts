@@ -3,7 +3,7 @@ entries:
   agedigitaltwins:
   - apiVersion: v2
     appVersion: 1.16.1
-    created: "2026-12-02T07:54:26.919533039Z"
+    created: "2026-12-02T08:01:57.175574719Z"
     description: Deploys and manages the Digital Twins for Apache AGE API, events
       and Apache AGE database with CloudnativePG
     digest: 51710eb6233462ef5faa34f98617ef163faea4dd0f3f5b7f6adaee32577ab829
@@ -24,7 +24,7 @@ entries:
     version: 0.29.1
   - apiVersion: v2
     appVersion: 1.14.6
-    created: "2026-12-02T07:54:26.918121901Z"
+    created: "2026-12-02T08:01:57.174471459Z"
     description: Deploys and manages the Digital Twins for Apache AGE API, events
       and Apache AGE database with CloudnativePG
     digest: 74ff272b34ef858ae700dcabb024188e92eba62c86c8da691132178cded2c420
@@ -45,7 +45,7 @@ entries:
     version: 0.28.6
   - apiVersion: v2
     appVersion: 1.14.5
-    created: "2026-12-02T07:54:26.916670309Z"
+    created: "2026-12-02T08:01:57.173323428Z"
     description: Deploys and manages the Digital Twins for Apache AGE API, events
       and Apache AGE database with CloudnativePG
     digest: 48acf88010b26c30bf5ae94f3a4167319f722fc2b40292d76342931f7abd9abc
@@ -66,7 +66,7 @@ entries:
     version: 0.28.5
   - apiVersion: v2
     appVersion: 1.14.5
-    created: "2026-12-02T07:54:26.915470192Z"
+    created: "2026-12-02T08:01:57.172147276Z"
     description: Deploys and manages the Digital Twins for Apache AGE API, events
       and Apache AGE database with CloudnativePG
     digest: 7e3bfc97318276d4ae2f6c408621ebdc84de90739e04e6138a566c30fad5524e
@@ -87,7 +87,7 @@ entries:
     version: 0.27.5
   - apiVersion: v2
     appVersion: 1.14.4
-    created: "2026-12-02T07:54:26.914261914Z"
+    created: "2026-12-02T08:01:57.170956257Z"
     description: Deploys and manages the Digital Twins for Apache AGE API, events
       and Apache AGE database with CloudnativePG
     digest: a5ee9adf210606f213422736dec3f690455862979fba1925c6e0dc50dd90b4be
@@ -108,7 +108,7 @@ entries:
     version: 0.27.4
   - apiVersion: v2
     appVersion: 1.14.3
-    created: "2026-12-02T07:54:26.913028158Z"
+    created: "2026-12-02T08:01:57.169121181Z"
     description: Deploys and manages the Digital Twins for Apache AGE API, events
       and Apache AGE database with CloudnativePG
     digest: 858adf1c47850052f6608f53b4cb27edc2a5445b40f2df74b8ca7d8632e5da4c
@@ -129,7 +129,7 @@ entries:
     version: 0.27.3
   - apiVersion: v2
     appVersion: 1.14.2
-    created: "2026-12-02T07:54:26.911331293Z"
+    created: "2026-12-02T08:01:57.167984907Z"
     description: Deploys and manages the Digital Twins for Apache AGE API, events
       and Apache AGE database with CloudnativePG
     digest: 08b8acd9f73046c01151412e2b581d00227c8eeac69dfd8616e7d88a1306400c
@@ -150,7 +150,7 @@ entries:
     version: 0.27.2
   - apiVersion: v2
     appVersion: 1.14.1
-    created: "2026-12-02T07:54:26.910125338Z"
+    created: "2026-12-02T08:01:57.166833476Z"
     description: Deploys and manages the Digital Twins for Apache AGE API, events
       and Apache AGE database with CloudnativePG
     digest: d6407ed817ed9cd560d1cd4cee5855f9af85f0d50cd69e97a871946d7f813d32
@@ -171,7 +171,7 @@ entries:
     version: 0.27.1
   - apiVersion: v2
     appVersion: 1.14.0
-    created: "2026-12-02T07:54:26.90891087Z"
+    created: "2026-12-02T08:01:57.165671318Z"
     description: Deploys and manages the Digital Twins for Apache AGE API, events
       and Apache AGE database with CloudnativePG
     digest: ef2a581f0812d60f8663ae020d7c542dd46253c76c5182abb3a33c98c7cd399a
@@ -192,7 +192,7 @@ entries:
     version: 0.27.0
   - apiVersion: v2
     appVersion: 1.14.0
-    created: "2026-12-02T07:54:26.90770142Z"
+    created: "2026-12-02T08:01:57.164458472Z"
     description: Deploys and manages the Digital Twins for Apache AGE API, events
       and Apache AGE database with CloudnativePG
     digest: 0ee9d47aea6e9a40dd3ef1ae2097e27e155a17d2b1983feafed7855a9bd2fd78
@@ -213,7 +213,7 @@ entries:
     version: 0.26.0
   - apiVersion: v2
     appVersion: 1.14.0
-    created: "2026-12-02T07:54:26.906611209Z"
+    created: "2026-12-02T08:01:57.163036957Z"
     description: Deploys and manages the Digital Twins for Apache AGE API, events
       and Apache AGE database with CloudnativePG
     digest: 656facd972348e7f1eae368628c85fbf97a8bbff8e813a12db8ece0062aee9c6
@@ -234,7 +234,7 @@ entries:
     version: 0.25.0
   - apiVersion: v2
     appVersion: 1.14.0
-    created: "2026-12-02T07:54:26.905033742Z"
+    created: "2026-12-02T08:01:57.161770049Z"
     description: Deploys and manages the Digital Twins for Apache AGE API, events
       and Apache AGE database with CloudnativePG
     digest: fd2fdcdf0dcac0e9ca9c2b382aabb82d0357a82bc93fbd1874fd2a2c77e06ed9
@@ -255,7 +255,7 @@ entries:
     version: 0.24.0
   - apiVersion: v2
     appVersion: 1.13.9
-    created: "2026-12-02T07:54:26.896131168Z"
+    created: "2026-12-02T08:01:57.152849744Z"
     description: Deploys and manages the Digital Twins for Apache AGE API, events
       and Apache AGE database with CloudnativePG
     digest: 60661c7dd2abd2ea4fc6607fb4ec0ae51d32333d02fda47bbf881d6841a94371
@@ -276,7 +276,7 @@ entries:
     version: 0.23.10
   - apiVersion: v2
     appVersion: 1.13.9
-    created: "2026-12-02T07:54:26.903989209Z"
+    created: "2026-12-02T08:01:57.160770089Z"
     description: Deploys and manages the Digital Twins for Apache AGE API, events
       and Apache AGE database with CloudnativePG
     digest: 1cea49bda73f78ee357012d099f6377617fa4099dfe8e1ab9608b08c17235136
@@ -297,7 +297,7 @@ entries:
     version: 0.23.9
   - apiVersion: v2
     appVersion: 1.13.8
-    created: "2026-12-02T07:54:26.902950534Z"
+    created: "2026-12-02T08:01:57.159759403Z"
     description: Deploys and manages the Digital Twins for Apache AGE API, events
       and Apache AGE database with CloudnativePG
     digest: 9ed47bc0d503338e28e30d28e143d054151750688df567987d55b5a07197c99f
@@ -318,7 +318,7 @@ entries:
     version: 0.23.8
   - apiVersion: v2
     appVersion: 1.13.7
-    created: "2026-12-02T07:54:26.901904398Z"
+    created: "2026-12-02T08:01:57.158722759Z"
     description: Deploys and manages the Digital Twins for Apache AGE API, events
       and Apache AGE database with CloudnativePG
     digest: 11fb6241b04ff38fc9c846f4c855e7d55e109fee6ccdd214269e0e33d900ac53
@@ -339,7 +339,7 @@ entries:
     version: 0.23.7
   - apiVersion: v2
     appVersion: 1.13.6
-    created: "2026-12-02T07:54:26.900828338Z"
+    created: "2026-12-02T08:01:57.157635175Z"
     description: Deploys and manages the Digital Twins for Apache AGE API, events
       and Apache AGE database with CloudnativePG
     digest: 921a7f6b5288946cc598c893199f1f05b832ad733827f009fe7857c2306e3dab
@@ -360,7 +360,7 @@ entries:
     version: 0.23.6
   - apiVersion: v2
     appVersion: 1.13.5
-    created: "2026-12-02T07:54:26.899760019Z"
+    created: "2026-12-02T08:01:57.155840519Z"
     description: Deploys and manages the Digital Twins for Apache AGE API, events
       and Apache AGE database with CloudnativePG
     digest: 5fe07cd955a6dfc651b0049eecf4c652116cc0b4639068ddeb770d6aa171662f
@@ -381,7 +381,7 @@ entries:
     version: 0.23.5
   - apiVersion: v2
     appVersion: 1.13.4
-    created: "2026-12-02T07:54:26.898238182Z"
+    created: "2026-12-02T08:01:57.154843614Z"
     description: Deploys and manages the Digital Twins for Apache AGE API, events
       and Apache AGE database with CloudnativePG
     digest: 0242478a73f4e67600af3a47d4c120046b41465e331318cbcef300d91f416365
@@ -402,7 +402,7 @@ entries:
     version: 0.23.4
   - apiVersion: v2
     appVersion: 1.13.3
-    created: "2026-12-02T07:54:26.897179207Z"
+    created: "2026-12-02T08:01:57.153838555Z"
     description: Deploys and manages the Digital Twins for Apache AGE API, events
       and Apache AGE database with CloudnativePG
     digest: c937d4c07a3b303817bf532c81ae7e5fc9632b768e5d665b97c2ef14e3c4c73e
@@ -423,7 +423,7 @@ entries:
     version: 0.23.3
   - apiVersion: v2
     appVersion: 1.13.3
-    created: "2026-12-02T07:54:26.895058142Z"
+    created: "2026-12-02T08:01:57.151856048Z"
     description: Deploys and manages the Digital Twins for Apache AGE API, events
       and Apache AGE database with CloudnativePG
     digest: fdd93b4e221a537738e5b0f3aa6727f941c8c825d9390b92a24b21f77c2304c2
@@ -444,7 +444,7 @@ entries:
     version: 0.22.3
   - apiVersion: v2
     appVersion: 1.13.2
-    created: "2026-12-02T07:54:26.894005356Z"
+    created: "2026-12-02T08:01:57.150734684Z"
     description: Deploys and manages the Digital Twins for Apache AGE API, events
       and Apache AGE database with CloudnativePG
     digest: 640ffcbc379e3b1d93d89385edda87ffcf86e23ac7df3b0a1a4e61f31f479e5a
@@ -465,7 +465,7 @@ entries:
     version: 0.22.2
   - apiVersion: v2
     appVersion: 1.13.2
-    created: "2026-12-02T07:54:26.892837558Z"
+    created: "2026-12-02T08:01:57.148978805Z"
     description: Deploys and manages the Digital Twins for Apache AGE API, events
       and Apache AGE database with CloudnativePG
     digest: 1b05356dc3401f2b4a1781bdac9b2cc13349a9caa1ed33b04b35139d85accf94
@@ -486,7 +486,7 @@ entries:
     version: 0.21.2
   - apiVersion: v2
     appVersion: 1.13.1
-    created: "2026-12-02T07:54:26.891285771Z"
+    created: "2026-12-02T08:01:57.148008981Z"
     description: Deploys and manages the Digital Twins for Apache AGE API, events
       and Apache AGE database with CloudnativePG
     digest: 09c0d436f1ee626e34c9d207a8cf4e82bd53e31afeae263b77d4090a2753210e
@@ -507,7 +507,7 @@ entries:
     version: 0.21.1
   - apiVersion: v2
     appVersion: 1.13.0
-    created: "2026-12-02T07:54:26.890279795Z"
+    created: "2026-12-02T08:01:57.147013087Z"
     description: Deploys and manages the Digital Twins for Apache AGE API, events
       and Apache AGE database with CloudnativePG
     digest: 3d99d0a9f8e77f5475e5c012d695e122aa20cc30ffccececa1693f9955b33277
@@ -528,7 +528,7 @@ entries:
     version: 0.21.0
   - apiVersion: v2
     appVersion: 1.13.0
-    created: "2026-12-02T07:54:26.889269383Z"
+    created: "2026-12-02T08:01:57.145975013Z"
     description: Deploys and manages the Digital Twins for Apache AGE API, events
       and Apache AGE database with CloudnativePG
     digest: 93793df7ebcd3cd7da37755cda0578ae313bb8d921fd8fe1f1142169fb6d6b26
@@ -549,7 +549,7 @@ entries:
     version: 0.20.0
   - apiVersion: v2
     appVersion: 1.12.1
-    created: "2026-12-02T07:54:26.888261795Z"
+    created: "2026-12-02T08:01:57.144959439Z"
     description: Deploys and manages the Digital Twins for Apache AGE API, events
       and Apache AGE database with CloudnativePG
     digest: dec7d3bbc150da6f3aa0e471f8eccd16395baede83c1cb35a2dcc1a1bb1ff12f
@@ -570,7 +570,7 @@ entries:
     version: 0.19.1
   - apiVersion: v2
     appVersion: 1.12.1
-    created: "2026-12-02T07:54:26.887239895Z"
+    created: "2026-12-02T08:01:57.14392862Z"
     description: Deploys and manages the Digital Twins for Apache AGE API, events
       and Apache AGE database with CloudnativePG
     digest: c112625f7f4fdb134f5e36342c91e3cd672fc396d3ae471cc2b4245a36ebd9ab
@@ -591,7 +591,7 @@ entries:
     version: 0.18.1
   - apiVersion: v2
     appVersion: 1.12.0
-    created: "2026-12-02T07:54:26.886203014Z"
+    created: "2026-12-02T08:01:57.142698706Z"
     description: Deploys and manages the Digital Twins for Apache AGE API, events
       and Apache AGE database with CloudnativePG
     digest: 3b64c32a8a83b9a107c12091631a888097f6402ad08df8af391b8a7128754ecd
@@ -612,7 +612,7 @@ entries:
     version: 0.18.0
   - apiVersion: v2
     appVersion: 1.11.8
-    created: "2026-12-02T07:54:26.885069176Z"
+    created: "2026-12-02T08:01:57.141203243Z"
     description: Deploys and manages the Digital Twins for Apache AGE API, events
       and Apache AGE database with CloudnativePG
     digest: 6f54e337801da86894ffb01f98dc0776e39d8475ed92c39191ed5c2bd735fb31
@@ -633,7 +633,7 @@ entries:
     version: 0.17.8
   - apiVersion: v2
     appVersion: 1.11.7
-    created: "2026-12-02T07:54:26.883422887Z"
+    created: "2026-12-02T08:01:57.140225858Z"
     description: Deploys and manages the Digital Twins for Apache AGE API, events
       and Apache AGE database with CloudnativePG
     digest: 806e0742bb3da7750388d919d05fac4e58fbd292048e9c0f978763f4b25b6036
@@ -654,7 +654,7 @@ entries:
     version: 0.17.7
   - apiVersion: v2
     appVersion: 1.11.6
-    created: "2026-12-02T07:54:26.88241598Z"
+    created: "2026-12-02T08:01:57.139183741Z"
     description: Deploys and manages the Digital Twins for Apache AGE API, events
       and Apache AGE database with CloudnativePG
     digest: dc573ec8528a2200f3444e7a68edf2bc31a470f9ea4dd2c461456501a39f6ed2
@@ -675,7 +675,7 @@ entries:
     version: 0.17.6
   - apiVersion: v2
     appVersion: 1.11.5
-    created: "2026-12-02T07:54:26.881401121Z"
+    created: "2026-12-02T08:01:57.138185096Z"
     description: Deploys and manages the Digital Twins for Apache AGE API, events
       and Apache AGE database with CloudnativePG
     digest: 08a418755dfef64e1e56ae97849755b515fafa558950782079e8f81581f23e9f
@@ -696,7 +696,7 @@ entries:
     version: 0.17.5
   - apiVersion: v2
     appVersion: 1.11.4
-    created: "2026-12-02T07:54:26.88038477Z"
+    created: "2026-12-02T08:01:57.137178148Z"
     description: Deploys and manages the Digital Twins for Apache AGE API, events
       and Apache AGE database with CloudnativePG
     digest: 08e0c13689426288aa6dd9af9c89defbbfa74645ebb0ac8ee6b0c9331536f939
@@ -717,7 +717,7 @@ entries:
     version: 0.17.4
   - apiVersion: v2
     appVersion: 1.11.3
-    created: "2026-12-02T07:54:26.879358263Z"
+    created: "2026-12-02T08:01:57.136162053Z"
     description: Deploys and manages the Digital Twins for Apache AGE API, events
       and Apache AGE database with CloudnativePG
     digest: 27292284870f11ee3c0a93236efd598c17e2f8607b0f3a3f197285947aface94
@@ -738,7 +738,7 @@ entries:
     version: 0.17.3
   - apiVersion: v2
     appVersion: 1.11.2
-    created: "2026-12-02T07:54:26.878306469Z"
+    created: "2026-12-02T08:01:57.13446864Z"
     description: Deploys and manages the Digital Twins for Apache AGE API, events
       and Apache AGE database with CloudnativePG
     digest: 780fbaf8a81b45ad24a0269b6908ace6f9aee9f3786a58ba2f6e152e03f92173
@@ -759,7 +759,7 @@ entries:
     version: 0.17.2
   - apiVersion: v2
     appVersion: 1.11.1
-    created: "2026-12-02T07:54:26.87673321Z"
+    created: "2026-12-02T08:01:57.133490461Z"
     description: Deploys and manages the Digital Twins for Apache AGE API, events
       and Apache AGE database with CloudnativePG
     digest: c9d2cdba4c382d8fd481bcde6bd7e6cecab00b9c59beecc9e1d31e27915ff41a
@@ -780,7 +780,7 @@ entries:
     version: 0.17.1
   - apiVersion: v2
     appVersion: 1.11.0
-    created: "2026-12-02T07:54:26.87571107Z"
+    created: "2026-12-02T08:01:57.132537479Z"
     description: Deploys and manages the Digital Twins for Apache AGE API, events
       and Apache AGE database with CloudnativePG
     digest: e71f9646ca6f5be4f9641a6066fbb432c24d4679feaa764994be10f9d3037e00
@@ -801,7 +801,7 @@ entries:
     version: 0.17.0
   - apiVersion: v2
     appVersion: 1.10.2
-    created: "2026-12-02T07:54:26.874645846Z"
+    created: "2026-12-02T08:01:57.131564493Z"
     description: Deploys and manages the Digital Twins for Apache AGE API, events
       and Apache AGE database with CloudnativePG
     digest: bee598b09eec06a301a999d8fde2361d19f56404967f43a245aec831f5fa1929
@@ -822,7 +822,7 @@ entries:
     version: 0.16.2
   - apiVersion: v2
     appVersion: 1.10.1
-    created: "2026-12-02T07:54:26.873624557Z"
+    created: "2026-12-02T08:01:57.13059075Z"
     description: Deploys and manages the Digital Twins for Apache AGE API, events
       and Apache AGE database with CloudnativePG
     digest: 76fddac5173a17780f39f489b6474ee89ad275a8273f1b19241b3861696c6b3a
@@ -843,7 +843,7 @@ entries:
     version: 0.16.1
   - apiVersion: v2
     appVersion: 1.10.0
-    created: "2026-12-02T07:54:26.872574466Z"
+    created: "2026-12-02T08:01:57.129554897Z"
     description: Deploys and manages the Digital Twins for Apache AGE API, events
       and Apache AGE database with CloudnativePG
     digest: 6d1a8045406a3d5a38243d695d65b4a15820910d1526f421a6ae19f6fd7d5db6
@@ -864,7 +864,7 @@ entries:
     version: 0.16.0
   - apiVersion: v2
     appVersion: 1.9.0
-    created: "2026-12-02T07:54:26.871406427Z"
+    created: "2026-12-02T08:01:57.127819055Z"
     description: Deploys and manages the Digital Twins for Apache AGE API, events
       and Apache AGE database with CloudnativePG
     digest: a8f03ee55dc85377cfed9881b678726fe3cf413189fb069fd7634f78b9031c69
@@ -885,7 +885,7 @@ entries:
     version: 0.15.0
   - apiVersion: v2
     appVersion: 1.8.8
-    created: "2026-12-02T07:54:26.86986456Z"
+    created: "2026-12-02T08:01:57.126836922Z"
     description: Deploys and manages the AGE Digital Twins API, events and Apache
       AGE database with CloudnativePG
     digest: b60fc64632201775064d06a746b4536e37073190e4d747d8694c0826a321cb61
@@ -906,7 +906,7 @@ entries:
     version: 0.14.8
   - apiVersion: v2
     appVersion: 1.8.7
-    created: "2026-12-02T07:54:26.868837302Z"
+    created: "2026-12-02T08:01:57.125830463Z"
     description: Deploys and manages the AGE Digital Twins API, events and Apache
       AGE database with CloudnativePG
     digest: 9ac52ba3a4f033f49dedab6fdcfd6919c449dc9281c981575021d33378e32da0
@@ -927,7 +927,7 @@ entries:
     version: 0.14.7
   - apiVersion: v2
     appVersion: 1.8.6
-    created: "2026-12-02T07:54:26.867815663Z"
+    created: "2026-12-02T08:01:57.124851296Z"
     description: Deploys and manages the AGE Digital Twins API, events and Apache
       AGE database with CloudnativePG
     digest: 3d5a6561ed1aaf802069e85365a0a8ffbc04da53b92b3c81aa4ea8ccdea63a49
@@ -948,7 +948,7 @@ entries:
     version: 0.14.6
   - apiVersion: v2
     appVersion: 1.8.5
-    created: "2026-12-02T07:54:26.866798501Z"
+    created: "2026-12-02T08:01:57.123864563Z"
     description: Deploys and manages the AGE Digital Twins API, events and Apache
       AGE database with CloudnativePG
     digest: d39bb6c8372371e6613d1770f5a3e0198527f44e44a87c3754d3212cf815f06f
@@ -969,7 +969,7 @@ entries:
     version: 0.14.5
   - apiVersion: v2
     appVersion: 1.8.4
-    created: "2026-12-02T07:54:26.865768038Z"
+    created: "2026-12-02T08:01:57.122803951Z"
     description: Deploys and manages the AGE Digital Twins API, events and Apache
       AGE database with CloudnativePG
     digest: f93ea48a0bd68710f1ef1a74bf6ddb088e109d08d7f396f2490a2bc53aa147d6
@@ -990,7 +990,7 @@ entries:
     version: 0.14.4
   - apiVersion: v2
     appVersion: 1.8.3
-    created: "2026-12-02T07:54:26.864708282Z"
+    created: "2026-12-02T08:01:57.120913674Z"
     description: Deploys and manages the AGE Digital Twins API, events and Apache
       AGE database with CloudnativePG
     digest: 2191571c7c8a284ca1bfc12f0966e7970dd866bb3a1a06dde2e8f78461a44e9b
@@ -1011,7 +1011,7 @@ entries:
     version: 0.14.3
   - apiVersion: v2
     appVersion: 1.8.2
-    created: "2026-12-02T07:54:26.863649427Z"
+    created: "2026-12-02T08:01:57.119945621Z"
     description: Deploys and manages the AGE Digital Twins API, events and Apache
       AGE database with CloudnativePG
     digest: d58a7c99d5ff940e60026eb4bf50fb30a6af81164df5868a73af29c8d491bf6b
@@ -1032,7 +1032,7 @@ entries:
     version: 0.14.2
   - apiVersion: v2
     appVersion: 1.8.1
-    created: "2026-12-02T07:54:26.861671021Z"
+    created: "2026-12-02T08:01:57.11895542Z"
     description: Deploys and manages the AGE Digital Twins API, events and Apache
       AGE database with CloudnativePG
     digest: 6dc5bf746c1126edd3ce5aebc6f9257e175e454a2bcadfd38bebbd099fd049d8
@@ -1053,7 +1053,7 @@ entries:
     version: 0.14.1
   - apiVersion: v2
     appVersion: 1.8.0
-    created: "2026-12-02T07:54:26.860663764Z"
+    created: "2026-12-02T08:01:57.117947684Z"
     description: Deploys and manages the AGE Digital Twins API, events and Apache
       AGE database with CloudnativePG
     digest: ae8b7697be7ed1942a4ade360939fa45875fe082b24f6c5a408314ad4ae3ecc7
@@ -1074,7 +1074,7 @@ entries:
     version: 0.14.0
   - apiVersion: v2
     appVersion: 1.7.0
-    created: "2026-12-02T07:54:26.859653612Z"
+    created: "2026-12-02T08:01:57.116966508Z"
     description: Deploys and manages the AGE Digital Twins API, events and Apache
       AGE database with CloudnativePG
     digest: c424bd1144064943802bd15811ac79a6e51eee9485c92444d6d79bfed3a3c337
@@ -1095,7 +1095,7 @@ entries:
     version: 0.13.0
   - apiVersion: v2
     appVersion: 1.6.9
-    created: "2026-12-02T07:54:26.858623069Z"
+    created: "2026-12-02T08:01:57.115913896Z"
     description: Deploys and manages the AGE Digital Twins API, events and Apache
       AGE database with CloudnativePG
     digest: 3827aa541d4225c5a7b00fb6975aaba47e0675b13a991f96a36f71c200e61779
@@ -1116,7 +1116,7 @@ entries:
     version: 0.12.9
   - apiVersion: v2
     appVersion: 1.6.8
-    created: "2026-12-02T07:54:26.857564205Z"
+    created: "2026-12-02T08:01:57.114211448Z"
     description: Deploys and manages the AGE Digital Twins API, events and Apache
       AGE database with CloudnativePG
     digest: 2b4e372f9777c1ee6bcc21dacf936ea65e986efbcb22b7fd7ea3a697b2c3a4a5
@@ -1127,7 +1127,7 @@ entries:
     version: 0.12.8
   - apiVersion: v2
     appVersion: 1.6.7
-    created: "2026-12-02T07:54:26.85653906Z"
+    created: "2026-12-02T08:01:57.113251977Z"
     description: Deploys and manages the AGE Digital Twins API, events and Apache
       AGE database with CloudnativePG
     digest: 2f434830424cf70f00f227293dc1e08f8fd26ff2ddd7080fb7e90347ec69d21b
@@ -1138,7 +1138,7 @@ entries:
     version: 0.12.7
   - apiVersion: v2
     appVersion: 1.6.6
-    created: "2026-12-02T07:54:26.85496214Z"
+    created: "2026-12-02T08:01:57.112323696Z"
     description: Deploys and manages the AGE Digital Twins API, events and Apache
       AGE database with CloudnativePG
     digest: 8424eab3b2131f59bc6b60c52e00aaad55a278b1dd915803c1e4e0777343dce5
@@ -1149,7 +1149,7 @@ entries:
     version: 0.12.6
   - apiVersion: v2
     appVersion: 1.6.5
-    created: "2026-12-02T07:54:26.853985338Z"
+    created: "2026-12-02T08:01:57.111359968Z"
     description: Deploys and manages the AGE Digital Twins API, events and Apache
       AGE database with CloudnativePG
     digest: 2c3ab67cfe03c8c0e7dc95065f29f7d4789efc73bc47419894353f6a055ee2f9
@@ -1160,7 +1160,7 @@ entries:
     version: 0.12.5
   - apiVersion: v2
     appVersion: 1.6.4
-    created: "2026-12-02T07:54:26.85300433Z"
+    created: "2026-12-02T08:01:57.110390565Z"
     description: Deploys and manages the AGE Digital Twins API, events and Apache
       AGE database with CloudnativePG
     digest: 6417d70386166cc4f8664bb4ffd6bf4a07a3576ceb50e744532741c337a20882
@@ -1171,7 +1171,7 @@ entries:
     version: 0.12.4
   - apiVersion: v2
     appVersion: 1.6.3
-    created: "2026-12-02T07:54:26.852012555Z"
+    created: "2026-12-02T08:01:57.109337561Z"
     description: Deploys and manages the AGE Digital Twins API, events and Apache
       AGE database with CloudnativePG
     digest: 1f2043ecad83393511fd097addd4c34b4807cb18dad18e46eaa49564a1a0e3d1
@@ -1182,7 +1182,7 @@ entries:
     version: 0.12.3
   - apiVersion: v2
     appVersion: 1.6.2
-    created: "2026-12-02T07:54:26.851005348Z"
+    created: "2026-12-02T08:01:57.107557493Z"
     description: Deploys and manages the AGE Digital Twins API, events and Apache
       AGE database with CloudnativePG
     digest: 1e67107ef18bcc230aaf8bf26def659b635f7def053e35f55f4a6415edd19318
@@ -1193,7 +1193,7 @@ entries:
     version: 0.12.2
   - apiVersion: v2
     appVersion: 1.6.1
-    created: "2026-12-02T07:54:26.849923619Z"
+    created: "2026-12-02T08:01:57.106601763Z"
     description: Deploys and manages the AGE Digital Twins API, events and Apache
       AGE database with CloudnativePG
     digest: e569adf528a7ad62293a574884a73f3f80b8bdd771941f88a7097e972c49b1f9
@@ -1204,7 +1204,7 @@ entries:
     version: 0.12.1
   - apiVersion: v2
     appVersion: 1.6.0
-    created: "2026-12-02T07:54:26.848357971Z"
+    created: "2026-12-02T08:01:57.105639123Z"
     description: Deploys and manages the AGE Digital Twins API, events and Apache
       AGE database with CloudnativePG
     digest: 2d93346d63a7935d7eea0d3931613bdaa9d3a812b753d8c7fb2f6aaf668ec866
@@ -1215,7 +1215,7 @@ entries:
     version: 0.12.0
   - apiVersion: v2
     appVersion: 1.5.16
-    created: "2026-12-02T07:54:26.839594229Z"
+    created: "2026-12-02T08:01:57.097201689Z"
     description: Deploys and manages the AGE Digital Twins API, events and Apache
       AGE database with CloudnativePG
     digest: bd6273a44f39d506d30883fb555bf511b9b0831edde05cb438b2bea679cb7c27
@@ -1226,7 +1226,7 @@ entries:
     version: 0.11.20
   - apiVersion: v2
     appVersion: 1.5.15
-    created: "2026-12-02T07:54:26.837613464Z"
+    created: "2026-12-02T08:01:57.094507991Z"
     description: Deploys and manages the AGE Digital Twins API, events and Apache
       AGE database with CloudnativePG
     digest: 8561c65498cc0b21daaca6550a1abf1e14b402132320e7a2b6ecd5b5bf71feac
@@ -1237,7 +1237,7 @@ entries:
     version: 0.11.19
   - apiVersion: v2
     appVersion: 1.5.14
-    created: "2026-12-02T07:54:26.83660826Z"
+    created: "2026-12-02T08:01:57.093553583Z"
     description: Deploys and manages the AGE Digital Twins API, events and Apache
       AGE database with CloudnativePG
     digest: 13d82ea2c226f2b845b99e61037836ba833b5e1a593c888b48423887f975e7c8
@@ -1248,7 +1248,7 @@ entries:
     version: 0.11.18
   - apiVersion: v2
     appVersion: 1.5.13
-    created: "2026-12-02T07:54:26.835577527Z"
+    created: "2026-12-02T08:01:57.092609642Z"
     description: Deploys and manages the AGE Digital Twins API, events and Apache
       AGE database with CloudnativePG
     digest: e008820ac6b4eef02977a2e233560fa5dc9efe0fedc0b4b5b6865340d4e938b6
@@ -1259,7 +1259,7 @@ entries:
     version: 0.11.17
   - apiVersion: v2
     appVersion: 1.5.13
-    created: "2026-12-02T07:54:26.833922785Z"
+    created: "2026-12-02T08:01:57.09165781Z"
     description: Deploys and manages the AGE Digital Twins API, events and Apache
       AGE database with CloudnativePG
     digest: 481b9e4de978606025b9176fac133c5392a732ad3a17d349d464225bb18d1181
@@ -1270,7 +1270,7 @@ entries:
     version: 0.11.16
   - apiVersion: v2
     appVersion: 1.5.13
-    created: "2026-12-02T07:54:26.83292379Z"
+    created: "2026-12-02T08:01:57.090662123Z"
     description: Deploys and manages the AGE Digital Twins API, events and Apache
       AGE database with CloudnativePG
     digest: 7e73e67e4b6d0127e59907cf86a3bfe42d82c054fe8ebb93100a0aff4b4dd287
@@ -1281,7 +1281,7 @@ entries:
     version: 0.11.15
   - apiVersion: v2
     appVersion: 1.5.13
-    created: "2026-12-02T07:54:26.831927729Z"
+    created: "2026-12-02T08:01:57.089045409Z"
     description: Deploys and manages the AGE Digital Twins API, events and Apache
       AGE database with CloudnativePG
     digest: 608703c218ce988b117d8ba589e536c9ccee326cd05b699d45de6359153ae957
@@ -1292,7 +1292,7 @@ entries:
     version: 0.11.14
   - apiVersion: v2
     appVersion: 1.5.13
-    created: "2026-12-02T07:54:26.830934543Z"
+    created: "2026-12-02T08:01:57.088074609Z"
     description: Deploys and manages the AGE Digital Twins API, events and Apache
       AGE database with CloudnativePG
     digest: 1184fd74eff29b53f8db10c00c022b21453e27268d1dcdde1072ba2038ad0eee
@@ -1303,7 +1303,7 @@ entries:
     version: 0.11.13
   - apiVersion: v2
     appVersion: 1.5.12
-    created: "2026-12-02T07:54:26.829922188Z"
+    created: "2026-12-02T08:01:57.087094403Z"
     description: Deploys and manages the AGE Digital Twins API, events and Apache
       AGE database with CloudnativePG
     digest: 104bac2a78359025c28887c50d5a7471a7759e8837515cffe12eca863d896c1e
@@ -1314,7 +1314,7 @@ entries:
     version: 0.11.12
   - apiVersion: v2
     appVersion: 1.5.11
-    created: "2026-12-02T07:54:26.828870684Z"
+    created: "2026-12-02T08:01:57.086046829Z"
     description: Deploys and manages the AGE Digital Twins API, events and Apache
       AGE database with CloudnativePG
     digest: 05c071373bb68083f9b7e82bc3762db9468ec22949ba521de1de4e059ffba4f7
@@ -1325,7 +1325,7 @@ entries:
     version: 0.11.11
   - apiVersion: v2
     appVersion: 1.5.10
-    created: "2026-12-02T07:54:26.827236443Z"
+    created: "2026-12-02T08:01:57.085093038Z"
     description: Deploys and manages the AGE Digital Twins API, events and Apache
       AGE database with CloudnativePG
     digest: d2c6955fd18c88b8916b320852ee666562a41f6a9ef211992319cdaa0cd64ab7
@@ -1336,7 +1336,7 @@ entries:
     version: 0.11.10
   - apiVersion: v2
     appVersion: 1.5.9
-    created: "2026-12-02T07:54:26.847358955Z"
+    created: "2026-12-02T08:01:57.104695956Z"
     description: Deploys and manages the AGE Digital Twins API, events and Apache
       AGE database
     digest: 42c4bd2eace4edb0a39cb62e41f1b345b1da3fc94ff7bf7b5f41377d5528d044
@@ -1347,7 +1347,7 @@ entries:
     version: 0.11.9
   - apiVersion: v2
     appVersion: 1.5.8
-    created: "2026-12-02T07:54:26.846363205Z"
+    created: "2026-12-02T08:01:57.103728839Z"
     description: Deploys and manages the AGE Digital Twins API, events and Apache
       AGE database
     digest: 784836cadce52a90fea8cbb738fb881621cc72c48704f1d97d7b03e1b8c29ec2
@@ -1358,7 +1358,7 @@ entries:
     version: 0.11.8
   - apiVersion: v2
     appVersion: 1.5.7
-    created: "2026-12-02T07:54:26.845366333Z"
+    created: "2026-12-02T08:01:57.102452875Z"
     description: Deploys and manages the AGE Digital Twins API, events and Apache
       AGE database
     digest: 5683a2c36d139ca9307f585356920e8b943c0054e876d66ef32f419f0b07499b
@@ -1369,7 +1369,7 @@ entries:
     version: 0.11.7
   - apiVersion: v2
     appVersion: 1.5.6
-    created: "2026-12-02T07:54:26.844338935Z"
+    created: "2026-12-02T08:01:57.101112686Z"
     description: Deploys and manages the AGE Digital Twins API, events and Apache
       AGE database
     digest: 7a82feaca4da90c90b054663d3546dd75fee5fb16cde6c13df8e41f237621949
@@ -1380,7 +1380,7 @@ entries:
     version: 0.11.6
   - apiVersion: v2
     appVersion: 1.5.5
-    created: "2026-12-02T07:54:26.843272529Z"
+    created: "2026-12-02T08:01:57.100177212Z"
     description: Deploys and manages the AGE Digital Twins API, events and Apache
       AGE database
     digest: af08beacea88d65c1587d90ee75230206de0efe01aaf72a3cd01889f70acb7a5
@@ -1391,7 +1391,7 @@ entries:
     version: 0.11.5
   - apiVersion: v2
     appVersion: 1.5.4
-    created: "2026-12-02T07:54:26.842162948Z"
+    created: "2026-12-02T08:01:57.099234203Z"
     description: Deploys and manages the AGE Digital Twins API, events and Apache
       AGE database
     digest: e6ff604fe72905e7d4346306ca70d9c85f86ad548e9807a200c7cb317c4b0a78
@@ -1402,7 +1402,7 @@ entries:
     version: 0.11.4
   - apiVersion: v2
     appVersion: 1.5.3
-    created: "2026-12-02T07:54:26.840572193Z"
+    created: "2026-12-02T08:01:57.098245965Z"
     description: Deploys and manages the AGE Digital Twins API, events and Apache
       AGE database
     digest: 53ab85709b71892334e1a84edfdcbf28f9366e36f5f8933f11cd24b3119a5e36
@@ -1413,7 +1413,7 @@ entries:
     version: 0.11.3
   - apiVersion: v2
     appVersion: 1.5.2
-    created: "2026-12-02T07:54:26.838614693Z"
+    created: "2026-12-02T08:01:57.095457746Z"
     description: Deploys and manages the AGE Digital Twins API, events and Apache
       AGE database
     digest: b383037a9d408e90bd5795ab9e0b2a392da66f165ceaafa082fa757f0271087d
@@ -1424,7 +1424,7 @@ entries:
     version: 0.11.2
   - apiVersion: v2
     appVersion: 1.5.1
-    created: "2026-12-02T07:54:26.826083397Z"
+    created: "2026-12-02T08:01:57.084035228Z"
     description: Deploys and manages the AGE Digital Twins API, events and Apache
       AGE database
     digest: 00c333c21613fb5ec63cb69d912886fc2d20c0b39f8b8b88cdff6e14f26529d2
@@ -1435,7 +1435,7 @@ entries:
     version: 0.11.1
   - apiVersion: v2
     appVersion: 1.5.0
-    created: "2026-12-02T07:54:26.825049509Z"
+    created: "2026-12-02T08:01:57.082277041Z"
     description: Deploys and manages the AGE Digital Twins API, events and Apache
       AGE database
     digest: 58b135b94ad79c3f68420d5db7b06a84ca6e752c00b0cc42431f5efc1367768f
@@ -1446,7 +1446,7 @@ entries:
     version: 0.11.0
   - apiVersion: v2
     appVersion: 1.4.3
-    created: "2026-12-02T07:54:26.823957785Z"
+    created: "2026-12-02T08:01:57.08121058Z"
     description: Deploys and manages the AGE Digital Twins API, events and Apache
       AGE database
     digest: 1c18044e2b33d8ac3ec85d6684334b8371660a0f10accd56b55936d81bfb06c3
@@ -1457,7 +1457,7 @@ entries:
     version: 0.10.3
   - apiVersion: v2
     appVersion: 1.4.2
-    created: "2026-12-02T07:54:26.822910027Z"
+    created: "2026-12-02T08:01:57.080238497Z"
     description: Deploys and manages the AGE Digital Twins API, events and Apache
       AGE database
     digest: 958034a95e79198ba07a844bcc4eec5fc370761eb6245f01d3afec749a0e0b32
@@ -1468,7 +1468,7 @@ entries:
     version: 0.10.2
   - apiVersion: v2
     appVersion: 1.4.0
-    created: "2026-12-02T07:54:26.821743932Z"
+    created: "2026-12-02T08:01:57.079212566Z"
     description: Deploys and manages the AGE Digital Twins API, events and Apache
       AGE database
     digest: 993d96ed347c0406157a48c0ccd5400d60f15ba0731f88ccea412410b043a67a
@@ -1483,10 +1483,10 @@ entries:
         .appVersion }}
     apiVersion: v2
     appVersion: 0.11.2
-    created: "2026-12-02T07:54:26.921878379Z"
+    created: "2026-12-02T08:01:57.178856071Z"
     description: A Helm chart for deploying the KtrlPlane Database Query Kubernetes
       operator
-    digest: ae8a9f9510fdd44d5956ead5c229e6dd31266b3ee5d1cda22bbd77ac34331299
+    digest: 93c233f058fe7219f298232216fe8b98a19b933fac9b56a0614798e1a552c2f4
     home: https://github.com/konnektr-io/db-query-operator
     keywords:
     - kubernetes-operator
@@ -1511,7 +1511,7 @@ entries:
         .appVersion }}
     apiVersion: v2
     appVersion: 0.11.1
-    created: "2026-12-02T07:54:26.921525451Z"
+    created: "2026-12-02T08:01:57.178494003Z"
     description: A Helm chart for deploying the KtrlPlane Database Query Kubernetes
       operator
     digest: 60d5e6edfbe39ff2efb89e1ebf38db4440f10ca936db20287eb729c0b82ece0b
@@ -1539,7 +1539,7 @@ entries:
         .appVersion }}
     apiVersion: v2
     appVersion: 0.11.0
-    created: "2026-12-02T07:54:26.921147866Z"
+    created: "2026-12-02T08:01:57.178122146Z"
     description: A Helm chart for deploying the KtrlPlane Database Query Kubernetes
       operator
     digest: 8c4eb293f8d18aac844f05e26a2bb072f7b5c8cccb7ae4d8328b2526ec6d3b5f
@@ -1567,7 +1567,7 @@ entries:
         .appVersion }}
     apiVersion: v2
     appVersion: 0.10.2
-    created: "2026-12-02T07:54:26.920791983Z"
+    created: "2026-12-02T08:01:57.177698131Z"
     description: A Helm chart for deploying the KtrlPlane Database Query Kubernetes
       operator
     digest: 0b2021662b6653dd861b4b52916159cb225a76c9bf8c3c538401f732812ac101
@@ -1595,7 +1595,7 @@ entries:
         .appVersion }}
     apiVersion: v2
     appVersion: 0.10.1
-    created: "2026-12-02T07:54:26.92048276Z"
+    created: "2026-12-02T08:01:57.176875163Z"
     description: A Helm chart for deploying the KtrlPlane Database Query Kubernetes
       operator
     digest: 0794cb8f76fed8742a750c6033c2e549c2abb62cdfd6647568030776a6c09bda
@@ -1623,7 +1623,7 @@ entries:
         .appVersion }}
     apiVersion: v2
     appVersion: 0.9.1
-    created: "2026-12-02T07:54:26.932749049Z"
+    created: "2026-12-02T08:01:57.18945961Z"
     description: A Helm chart for deploying the KtrlPlane Database Query Kubernetes
       operator
     digest: 0897b09d54d24c2d735ec1090f5962936f785398f3d80f9daae26fa08e2a5e68
@@ -1651,7 +1651,7 @@ entries:
         .appVersion }}
     apiVersion: v2
     appVersion: 0.9.0
-    created: "2026-12-02T07:54:26.932447318Z"
+    created: "2026-12-02T08:01:57.189172792Z"
     description: A Helm chart for deploying the KtrlPlane Database Query Kubernetes
       operator
     digest: 12732f85148c735d6f369a20b61408b4153a1f9a8cd7ba10b37930b6c02f2b44
@@ -1679,7 +1679,7 @@ entries:
         .appVersion }}
     apiVersion: v2
     appVersion: 0.8.8
-    created: "2026-12-02T07:54:26.932126357Z"
+    created: "2026-12-02T08:01:57.18887009Z"
     description: A Helm chart for deploying the KtrlPlane Database Query Kubernetes
       operator
     digest: 3e8b0769cee0099777a797e8fa82e4b338bb219c7c205417c66435603368484d
@@ -1707,7 +1707,7 @@ entries:
         .appVersion }}
     apiVersion: v2
     appVersion: 0.8.7
-    created: "2026-12-02T07:54:26.931831235Z"
+    created: "2026-12-02T08:01:57.188513433Z"
     description: A Helm chart for deploying the KtrlPlane Database Query Kubernetes
       operator
     digest: f91d37985ca5878b9760db3f531b46627fc75421726e6a32552130479f5f1d76
@@ -1735,7 +1735,7 @@ entries:
         .appVersion }}
     apiVersion: v2
     appVersion: 0.8.6
-    created: "2026-12-02T07:54:26.931528322Z"
+    created: "2026-12-02T08:01:57.187893453Z"
     description: A Helm chart for deploying the KtrlPlane Database Query Kubernetes
       operator
     digest: 750820fd8fc583da06b3930e134eeeb7a320cc421af79502d3a48b71c8cf8957
@@ -1763,7 +1763,7 @@ entries:
         .appVersion }}
     apiVersion: v2
     appVersion: 0.8.5
-    created: "2026-12-02T07:54:26.93121301Z"
+    created: "2026-12-02T08:01:57.18717086Z"
     description: A Helm chart for deploying the KtrlPlane Database Query Kubernetes
       operator
     digest: 5783aeec04ced2a8a7b9aaa9ea094c5babd4a56a8db0f4e7f1d8d2cbbd61ef37
@@ -1788,7 +1788,7 @@ entries:
         .appVersion }}
     apiVersion: v2
     appVersion: 0.8.4
-    created: "2026-12-02T07:54:26.930891068Z"
+    created: "2026-12-02T08:01:57.186903438Z"
     description: A Helm chart for deploying the KtrlPlane Database Query Kubernetes
       operator
     digest: 5d334d646ab92e2257fb39d1a761814c7772cd0d424d36957ef1a8191ba66957
@@ -1813,7 +1813,7 @@ entries:
         .appVersion }}
     apiVersion: v2
     appVersion: 0.8.3
-    created: "2026-12-02T07:54:26.930582176Z"
+    created: "2026-12-02T08:01:57.186626501Z"
     description: A Helm chart for deploying the KtrlPlane Database Query Kubernetes
       operator
     digest: 9fe4d9c10914cbe60b330f13c661925dc253bf8bfcdd9eac6419ba408e9f44ae
@@ -1838,7 +1838,7 @@ entries:
         .appVersion }}
     apiVersion: v2
     appVersion: 0.8.2
-    created: "2026-12-02T07:54:26.930248507Z"
+    created: "2026-12-02T08:01:57.186341749Z"
     description: A Helm chart for deploying the KtrlPlane Database Query Kubernetes
       operator
     digest: 298e7dd2e66336132de105408e7109895db165ea9c0e03d566edd065e3769f66
@@ -1863,7 +1863,7 @@ entries:
         .appVersion }}
     apiVersion: v2
     appVersion: 0.8.0
-    created: "2026-12-02T07:54:26.929647982Z"
+    created: "2026-12-02T08:01:57.186057156Z"
     description: A Helm chart for deploying the KtrlPlane Database Query Kubernetes
       operator
     digest: 7ab446e69d2254c365134e34983462c0a6665bfc40a45a584b8a38ff162f6ad5
@@ -1888,7 +1888,7 @@ entries:
         .appVersion }}
     apiVersion: v2
     appVersion: 0.7.0
-    created: "2026-12-02T07:54:26.929113873Z"
+    created: "2026-12-02T08:01:57.185789466Z"
     description: A Helm chart for deploying the KtrlPlane Database Query Kubernetes
       operator
     digest: 401938788d6f068140f7e8c4435350650606b004752fcec137d5a37f926c74ff
@@ -1913,7 +1913,7 @@ entries:
         .appVersion }}
     apiVersion: v2
     appVersion: 0.6.5
-    created: "2026-12-02T07:54:26.928766774Z"
+    created: "2026-12-02T08:01:57.185507688Z"
     description: A Helm chart for deploying the KtrlPlane Database Query Kubernetes
       operator
     digest: c51ef6735dbf733020431274d652bad5c40166f400cd5bf6a0f3d4e7507f1ed2
@@ -1938,7 +1938,7 @@ entries:
         .appVersion }}
     apiVersion: v2
     appVersion: 0.6.4
-    created: "2026-12-02T07:54:26.928488797Z"
+    created: "2026-12-02T08:01:57.185236374Z"
     description: A Helm chart for deploying the KtrlPlane Database Query Kubernetes
       operator
     digest: 03000382ef14da3d6d8dd696f17956e770e7c9020a92686cab65743f105ba2da
@@ -1963,7 +1963,7 @@ entries:
         .appVersion }}
     apiVersion: v2
     appVersion: 0.6.3
-    created: "2026-12-02T07:54:26.928205754Z"
+    created: "2026-12-02T08:01:57.184971843Z"
     description: A Helm chart for deploying the KtrlPlane Database Query Kubernetes
       operator
     digest: 8f1edf93a42b366a5dae88297b792acf85e8f3b46299b20ca05c7bbfbc3e2a4f
@@ -1988,7 +1988,7 @@ entries:
         .appVersion }}
     apiVersion: v2
     appVersion: 0.6.2
-    created: "2026-12-02T07:54:26.927930862Z"
+    created: "2026-12-02T08:01:57.184704175Z"
     description: A Helm chart for deploying the KtrlPlane Database Query Kubernetes
       operator
     digest: c0edafad0ffafd91822dd499d5c8c94f92f5ec367bdfa540951dd95d426fc037
@@ -2013,7 +2013,7 @@ entries:
         .appVersion }}
     apiVersion: v2
     appVersion: 0.6.1
-    created: "2026-12-02T07:54:26.927645896Z"
+    created: "2026-12-02T08:01:57.184419991Z"
     description: A Helm chart for deploying the KtrlPlane Database Query Kubernetes
       operator
     digest: 4ae32373b424f8da073f887c639818481f5570d4e1f49ffcd696396e05e740c9
@@ -2038,7 +2038,7 @@ entries:
         .appVersion }}
     apiVersion: v2
     appVersion: 0.6.1
-    created: "2026-12-02T07:54:26.927373779Z"
+    created: "2026-12-02T08:01:57.184145449Z"
     description: A Helm chart for deploying the KtrlPlane Database Query Kubernetes
       operator
     digest: d88ee148fdb9fd1bb40202e96324dbbc67861748e753d881619b1cd656113ee6
@@ -2063,7 +2063,7 @@ entries:
         .appVersion }}
     apiVersion: v2
     appVersion: 0.6.0
-    created: "2026-12-02T07:54:26.927073329Z"
+    created: "2026-12-02T08:01:57.183869086Z"
     description: A Helm chart for deploying the KtrlPlane Database Query Kubernetes
       operator
     digest: 6b1506515910c8995becbf8436d720cb497fcf196ea5a6e8d1b365087ee1d8c8
@@ -2088,7 +2088,7 @@ entries:
         .appVersion }}
     apiVersion: v2
     appVersion: 0.5.0
-    created: "2026-12-02T07:54:26.926787371Z"
+    created: "2026-12-02T08:01:57.183558421Z"
     description: A Helm chart for deploying the KtrlPlane Database Query Kubernetes
       operator
     digest: 1592e9e024cced5f421d67368c31f614194bb88e4877a758eed8ce0531b7cd6d
@@ -2113,7 +2113,7 @@ entries:
         .appVersion }}
     apiVersion: v2
     appVersion: 0.4.0
-    created: "2026-12-02T07:54:26.926514432Z"
+    created: "2026-12-02T08:01:57.18325131Z"
     description: A Helm chart for deploying the KtrlPlane Database Query Kubernetes
       operator
     digest: 0078a088630443812011bbb1f06ff36c37968f2a67c9dee6f34d04a529e9bb61
@@ -2138,7 +2138,7 @@ entries:
         .appVersion }}
     apiVersion: v2
     appVersion: 0.4.0
-    created: "2026-12-02T07:54:26.926236226Z"
+    created: "2026-12-02T08:01:57.182644761Z"
     description: A Helm chart for deploying the KtrlPlane Database Query Kubernetes
       operator
     digest: 6cdbeb49305d33c44fbd26cc5553ac24197d19874b2a7c97b9432dd8d9bee4f2
@@ -2163,7 +2163,7 @@ entries:
         .appVersion }}
     apiVersion: v2
     appVersion: 0.4.0
-    created: "2026-12-02T07:54:26.925942957Z"
+    created: "2026-12-02T08:01:57.182043843Z"
     description: A Helm chart for deploying the KtrlPlane Database Query Kubernetes
       operator
     digest: 9c07090eeaa49e8c3c5dd859b584d79ce77cca77e38f7598c16a2be4cb48ee8f
@@ -2188,7 +2188,7 @@ entries:
         .appVersion }}
     apiVersion: v2
     appVersion: 0.4.0
-    created: "2026-12-02T07:54:26.925661726Z"
+    created: "2026-12-02T08:01:57.181792299Z"
     description: A Helm chart for deploying the KtrlPlane Database Query Kubernetes
       operator
     digest: 21973be040e3a18412e2b04fd22521ca5ce524664b3aeb0bd4e400c9db6822e7
@@ -2213,7 +2213,7 @@ entries:
         .appVersion }}
     apiVersion: v2
     appVersion: 0.3.0
-    created: "2026-12-02T07:54:26.925374496Z"
+    created: "2026-12-02T08:01:57.18152007Z"
     description: A Helm chart for deploying the KtrlPlane Database Query Kubernetes
       operator
     digest: e9f28ef3ae27890464dedeab2f53548ead762356029eb728a0c6cddabb4ac1c5
@@ -2238,7 +2238,7 @@ entries:
         .appVersion }}
     apiVersion: v2
     appVersion: 0.2.8
-    created: "2026-12-02T07:54:26.922446159Z"
+    created: "2026-12-02T08:01:57.179420841Z"
     description: A Helm chart for deploying the KtrlPlane Database Query Kubernetes
       operator
     digest: a7dbf4409fa59a00c818f64076f0e0faa9385da261c61ecf46124f3bb105ca33
@@ -2263,7 +2263,7 @@ entries:
         .appVersion }}
     apiVersion: v2
     appVersion: 0.2.7
-    created: "2026-12-02T07:54:26.925058563Z"
+    created: "2026-12-02T08:01:57.181268942Z"
     description: A Helm chart for deploying the KtrlPlane Database Query Kubernetes
       operator
     digest: 01c6f8ee4dcf2e02adcf8de51109975f8a26bf506cce70f7bf951be9792c0afd
@@ -2288,7 +2288,7 @@ entries:
         .appVersion }}
     apiVersion: v2
     appVersion: 0.2.6
-    created: "2026-12-02T07:54:26.924767678Z"
+    created: "2026-12-02T08:01:57.181015462Z"
     description: A Helm chart for deploying the KtrlPlane Database Query Kubernetes
       operator
     digest: ab1aa2b2b8fa6428bb3177590594515a078ce435958be6ee29eebde53aea26a2
@@ -2313,7 +2313,7 @@ entries:
         .appVersion }}
     apiVersion: v2
     appVersion: 0.2.5
-    created: "2026-12-02T07:54:26.924446738Z"
+    created: "2026-12-02T08:01:57.180762791Z"
     description: A Helm chart for deploying the KtrlPlane Database Query Kubernetes
       operator
     digest: c98d5891c012881c31b396a0198a693702686ce53580fac99e66d65e49a3189e
@@ -2338,7 +2338,7 @@ entries:
         .appVersion }}
     apiVersion: v2
     appVersion: 0.2.4
-    created: "2026-12-02T07:54:26.923679084Z"
+    created: "2026-12-02T08:01:57.180488761Z"
     description: A Helm chart for deploying the KtrlPlane Database Query Kubernetes
       operator
     digest: 272ffc38e2a39c7eae2d02a8efef059cd961521f557b0dcfd2afc6b5dee6753e
@@ -2363,7 +2363,7 @@ entries:
         .appVersion }}
     apiVersion: v2
     appVersion: 0.2.3
-    created: "2026-12-02T07:54:26.923265385Z"
+    created: "2026-12-02T08:01:57.18023281Z"
     description: A Helm chart for deploying the KtrlPlane Database Query Kubernetes
       operator
     digest: 536fd9a0c9afe84ded5f69a999d2314d390c286a73b549ea27fc112670458a13
@@ -2388,7 +2388,7 @@ entries:
         .appVersion }}
     apiVersion: v2
     appVersion: 0.2.2
-    created: "2026-12-02T07:54:26.922996663Z"
+    created: "2026-12-02T08:01:57.179971891Z"
     description: A Helm chart for deploying the KtrlPlane Database Query Kubernetes
       operator
     digest: 35e08713593581a30eb76c1c61ccf6d0e1d709bbcff5c8b945f682867ea918d5
@@ -2413,7 +2413,7 @@ entries:
         .appVersion }}
     apiVersion: v2
     appVersion: 0.2.2
-    created: "2026-12-02T07:54:26.922716543Z"
+    created: "2026-12-02T08:01:57.179703379Z"
     description: A Helm chart for deploying the KtrlPlane Database Query Kubernetes
       operator
     digest: 50c5dcecdd12ca9a42d4769516a68d05c211930fe513d25c044a952a959c0a8d
@@ -2438,7 +2438,7 @@ entries:
         }}/config/crd/bases
     apiVersion: v2
     appVersion: 0.2.0
-    created: "2026-12-02T07:54:26.922157797Z"
+    created: "2026-12-02T08:01:57.17913817Z"
     description: A Helm chart for deploying the KtrlPlane Database Query Kubernetes
       operator
     digest: edd027b6baacd0094527ea259c0557201a41a8a3cb01ec27db4cc791bcd078d6
@@ -2463,7 +2463,7 @@ entries:
         }}/config/crd/bases
     apiVersion: v2
     appVersion: 0.1.0
-    created: "2026-12-02T07:54:26.920138355Z"
+    created: "2026-12-02T08:01:57.17614045Z"
     description: A Helm chart for deploying the KtrlPlane Database Query Kubernetes
       operator
     digest: ffcfb2eba0e4f9abbc353a7641be037859957472b2f69e29c05c3bdb8ce0abb2
@@ -2488,7 +2488,7 @@ entries:
         }}/config/crd/bases
     apiVersion: v2
     appVersion: 0.1.0
-    created: "2026-12-02T07:54:26.919844034Z"
+    created: "2026-12-02T08:01:57.175874505Z"
     description: A Helm chart for deploying the KtrlPlane Database Query Kubernetes
       operator
     digest: 1776efd0c9184692b889cb5b7ec401c195efbf2af21ca1af0da9ef97591f35ce
@@ -2511,7 +2511,7 @@ entries:
   graph:
   - apiVersion: v2
     appVersion: 1.30.0
-    created: "2026-12-02T07:54:27.032994677Z"
+    created: "2026-12-02T08:01:57.282583746Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -2519,7 +2519,7 @@ entries:
       version: 0.7.0
     description: Deploys and manages the Konnektr Graph API, Events and Apache AGE
       database with CloudnativePG
-    digest: b15c1057cbab412559de992d388d0fd1c12ab323f5d9f1405c5067109dfea167
+    digest: b30360f587a3c215311487aee68dfbb99cb7dedbbc4821a8e432a973f0cdcd4a
     home: https://docs.konnektr.io/docs/graph
     keywords:
     - graph
@@ -2543,7 +2543,7 @@ entries:
     version: 0.16.3
   - apiVersion: v2
     appVersion: 1.30.0
-    created: "2026-12-02T07:54:27.029647808Z"
+    created: "2026-12-02T08:01:57.279266939Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -2575,7 +2575,7 @@ entries:
     version: 0.16.2
   - apiVersion: v2
     appVersion: 1.30.0
-    created: "2026-12-02T07:54:27.025578107Z"
+    created: "2026-12-02T08:01:57.275985785Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -2607,7 +2607,7 @@ entries:
     version: 0.16.1
   - apiVersion: v2
     appVersion: 1.30.0
-    created: "2026-12-02T07:54:27.022276826Z"
+    created: "2026-12-02T08:01:57.271908322Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -2639,7 +2639,7 @@ entries:
     version: 0.16.0
   - apiVersion: v2
     appVersion: 1.30.0
-    created: "2026-12-02T07:54:27.018874163Z"
+    created: "2026-12-02T08:01:57.268688652Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -2671,7 +2671,7 @@ entries:
     version: 0.15.0
   - apiVersion: v2
     appVersion: 1.29.4
-    created: "2026-12-02T07:54:26.981562578Z"
+    created: "2026-12-02T08:01:57.23834116Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -2702,7 +2702,7 @@ entries:
     version: 0.14.11
   - apiVersion: v2
     appVersion: 1.29.4
-    created: "2026-12-02T07:54:26.97839005Z"
+    created: "2026-12-02T08:01:57.235247307Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -2733,7 +2733,7 @@ entries:
     version: 0.14.10
   - apiVersion: v2
     appVersion: 1.29.3
-    created: "2026-12-02T07:54:27.014841597Z"
+    created: "2026-12-02T08:01:57.264884856Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -2764,7 +2764,7 @@ entries:
     version: 0.14.9
   - apiVersion: v2
     appVersion: 1.29.2
-    created: "2026-12-02T07:54:27.011747636Z"
+    created: "2026-12-02T08:01:57.261929438Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -2795,7 +2795,7 @@ entries:
     version: 0.14.8
   - apiVersion: v2
     appVersion: 1.29.1
-    created: "2026-12-02T07:54:27.007527235Z"
+    created: "2026-12-02T08:01:57.258160606Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -2826,7 +2826,7 @@ entries:
     version: 0.14.7
   - apiVersion: v2
     appVersion: 1.29.0
-    created: "2026-12-02T07:54:27.002115435Z"
+    created: "2026-12-02T08:01:57.255147138Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -2857,7 +2857,7 @@ entries:
     version: 0.14.6
   - apiVersion: v2
     appVersion: 1.28.0
-    created: "2026-12-02T07:54:26.996727902Z"
+    created: "2026-12-02T08:01:57.252074633Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -2888,7 +2888,7 @@ entries:
     version: 0.14.5
   - apiVersion: v2
     appVersion: 1.27.2
-    created: "2026-12-02T07:54:26.991486512Z"
+    created: "2026-12-02T08:01:57.248086141Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -2919,7 +2919,7 @@ entries:
     version: 0.14.4
   - apiVersion: v2
     appVersion: 1.27.1
-    created: "2026-12-02T07:54:26.988402997Z"
+    created: "2026-12-02T08:01:57.245032353Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -2950,7 +2950,7 @@ entries:
     version: 0.14.3
   - apiVersion: v2
     appVersion: 1.27.0
-    created: "2026-12-02T07:54:26.984628377Z"
+    created: "2026-12-02T08:01:57.241363064Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -2981,7 +2981,7 @@ entries:
     version: 0.14.2
   - apiVersion: v2
     appVersion: 1.26.1
-    created: "2026-12-02T07:54:26.974345306Z"
+    created: "2026-12-02T08:01:57.231371371Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -3012,7 +3012,7 @@ entries:
     version: 0.14.1
   - apiVersion: v2
     appVersion: 1.26.0
-    created: "2026-12-02T07:54:26.971273038Z"
+    created: "2026-12-02T08:01:57.228291591Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -3043,7 +3043,7 @@ entries:
     version: 0.14.0
   - apiVersion: v2
     appVersion: 1.25.1
-    created: "2026-12-02T07:54:26.968133759Z"
+    created: "2026-12-02T08:01:57.224105964Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -3074,7 +3074,7 @@ entries:
     version: 0.13.1
   - apiVersion: v2
     appVersion: 1.24.7
-    created: "2026-12-02T07:54:26.96444921Z"
+    created: "2026-12-02T08:01:57.221099122Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -3105,7 +3105,7 @@ entries:
     version: 0.12.7
   - apiVersion: v2
     appVersion: 1.24.7
-    created: "2026-12-02T07:54:26.961095741Z"
+    created: "2026-12-02T08:01:57.218077136Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -3136,7 +3136,7 @@ entries:
     version: 0.11.7
   - apiVersion: v2
     appVersion: 1.24.6
-    created: "2026-12-02T07:54:26.957584225Z"
+    created: "2026-12-02T08:01:57.214315046Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -3167,7 +3167,7 @@ entries:
     version: 0.11.6
   - apiVersion: v2
     appVersion: 1.24.5
-    created: "2026-12-02T07:54:26.954582152Z"
+    created: "2026-12-02T08:01:57.211454728Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -3198,7 +3198,7 @@ entries:
     version: 0.11.5
   - apiVersion: v2
     appVersion: 1.24.4
-    created: "2026-12-02T07:54:26.950863977Z"
+    created: "2026-12-02T08:01:57.207780403Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -3229,7 +3229,7 @@ entries:
     version: 0.11.4
   - apiVersion: v2
     appVersion: 1.24.3
-    created: "2026-12-02T07:54:26.947881012Z"
+    created: "2026-12-02T08:01:57.204851133Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -3260,7 +3260,7 @@ entries:
     version: 0.11.3
   - apiVersion: v2
     appVersion: 1.24.2
-    created: "2026-12-02T07:54:26.944723796Z"
+    created: "2026-12-02T08:01:57.201129975Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -3291,7 +3291,7 @@ entries:
     version: 0.11.2
   - apiVersion: v2
     appVersion: 1.24.1
-    created: "2026-12-02T07:54:26.940959177Z"
+    created: "2026-12-02T08:01:57.198118796Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -3322,7 +3322,7 @@ entries:
     version: 0.11.1
   - apiVersion: v2
     appVersion: 1.24.0
-    created: "2026-12-02T07:54:26.937989923Z"
+    created: "2026-12-02T08:01:57.194936275Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -3353,7 +3353,7 @@ entries:
     version: 0.10.0
   - apiVersion: v2
     appVersion: 1.21.0
-    created: "2026-12-02T07:54:27.254011574Z"
+    created: "2026-12-02T08:01:57.489500483Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -3384,7 +3384,7 @@ entries:
     version: 0.9.0
   - apiVersion: v2
     appVersion: 1.20.3
-    created: "2026-12-02T07:54:27.249864693Z"
+    created: "2026-12-02T08:01:57.486226453Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -3415,7 +3415,7 @@ entries:
     version: 0.8.3
   - apiVersion: v2
     appVersion: 1.20.2
-    created: "2026-12-02T07:54:27.245371007Z"
+    created: "2026-12-02T08:01:57.483764658Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -3446,7 +3446,7 @@ entries:
     version: 0.8.2
   - apiVersion: v2
     appVersion: 1.20.1
-    created: "2026-12-02T07:54:27.240946635Z"
+    created: "2026-12-02T08:01:57.48093564Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -3477,7 +3477,7 @@ entries:
     version: 0.8.1
   - apiVersion: v2
     appVersion: 1.19.5
-    created: "2026-12-02T07:54:27.235991774Z"
+    created: "2026-12-02T08:01:57.477944566Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -3508,7 +3508,7 @@ entries:
     version: 0.7.5
   - apiVersion: v2
     appVersion: 1.19.3
-    created: "2026-12-02T07:54:27.233445042Z"
+    created: "2026-12-02T08:01:57.475488657Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -3539,7 +3539,7 @@ entries:
     version: 0.7.3
   - apiVersion: v2
     appVersion: 1.19.1
-    created: "2026-12-02T07:54:27.230709769Z"
+    created: "2026-12-02T08:01:57.472535416Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -3570,7 +3570,7 @@ entries:
     version: 0.7.1
   - apiVersion: v2
     appVersion: 1.19.0
-    created: "2026-12-02T07:54:27.226227325Z"
+    created: "2026-12-02T08:01:57.469706731Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -3601,7 +3601,7 @@ entries:
     version: 0.7.0
   - apiVersion: v2
     appVersion: 1.18.0
-    created: "2026-12-02T07:54:27.221709052Z"
+    created: "2026-12-02T08:01:57.467242772Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -3632,7 +3632,7 @@ entries:
     version: 0.6.0
   - apiVersion: v2
     appVersion: 1.18.0
-    created: "2026-12-02T07:54:27.21716445Z"
+    created: "2026-12-02T08:01:57.464076721Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -3663,7 +3663,7 @@ entries:
     version: 0.5.4
   - apiVersion: v2
     appVersion: 1.18.0
-    created: "2026-12-02T07:54:27.213727281Z"
+    created: "2026-12-02T08:01:57.46154216Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -3694,7 +3694,7 @@ entries:
     version: 0.5.3
   - apiVersion: v2
     appVersion: 1.18.0-preview.30
-    created: "2026-12-02T07:54:27.211149573Z"
+    created: "2026-12-02T08:01:57.459041252Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -3725,7 +3725,7 @@ entries:
     version: 0.5.2
   - apiVersion: v2
     appVersion: 1.18.0-preview.29
-    created: "2026-12-02T07:54:27.208016799Z"
+    created: "2026-12-02T08:01:57.455569432Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -3756,7 +3756,7 @@ entries:
     version: 0.5.1
   - apiVersion: v2
     appVersion: 1.18.0-preview.29
-    created: "2026-12-02T07:54:27.20545847Z"
+    created: "2026-12-02T08:01:57.452812003Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -3787,7 +3787,7 @@ entries:
     version: 0.5.0
   - apiVersion: v2
     appVersion: 1.18.0-preview.29
-    created: "2026-12-02T07:54:27.190630201Z"
+    created: "2026-12-02T08:01:57.438142855Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -3818,7 +3818,7 @@ entries:
     version: 0.4.49
   - apiVersion: v2
     appVersion: 1.18.0-preview.28
-    created: "2026-12-02T07:54:27.187908567Z"
+    created: "2026-12-02T08:01:57.434863308Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -3849,7 +3849,7 @@ entries:
     version: 0.4.48
   - apiVersion: v2
     appVersion: 1.18.0-preview.27
-    created: "2026-12-02T07:54:27.185168947Z"
+    created: "2026-12-02T08:01:57.43225274Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -3880,7 +3880,7 @@ entries:
     version: 0.4.47
   - apiVersion: v2
     appVersion: 1.18.0-preview.26
-    created: "2026-12-02T07:54:27.181872658Z"
+    created: "2026-12-02T08:01:57.429544235Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -3911,7 +3911,7 @@ entries:
     version: 0.4.46
   - apiVersion: v2
     appVersion: 1.18.0-preview.25
-    created: "2026-12-02T07:54:27.179148281Z"
+    created: "2026-12-02T08:01:57.4261376Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -3942,7 +3942,7 @@ entries:
     version: 0.4.45
   - apiVersion: v2
     appVersion: 1.18.0-preview.24
-    created: "2026-12-02T07:54:27.175766965Z"
+    created: "2026-12-02T08:01:57.42351228Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -3973,7 +3973,7 @@ entries:
     version: 0.4.44
   - apiVersion: v2
     appVersion: 1.18.0-preview.23
-    created: "2026-12-02T07:54:27.173075407Z"
+    created: "2026-12-02T08:01:57.420773188Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -4004,7 +4004,7 @@ entries:
     version: 0.4.43
   - apiVersion: v2
     appVersion: 1.18.0-preview.21
-    created: "2026-12-02T07:54:27.170343988Z"
+    created: "2026-12-02T08:01:57.417303071Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -4035,7 +4035,7 @@ entries:
     version: 0.4.42
   - apiVersion: v2
     appVersion: 1.18.0-preview.20
-    created: "2026-12-02T07:54:27.166972497Z"
+    created: "2026-12-02T08:01:57.414599167Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -4066,7 +4066,7 @@ entries:
     version: 0.4.41
   - apiVersion: v2
     appVersion: 1.18.0-preview.19
-    created: "2026-12-02T07:54:27.164294449Z"
+    created: "2026-12-02T08:01:57.411296014Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -4097,7 +4097,7 @@ entries:
     version: 0.4.40
   - apiVersion: v2
     appVersion: 1.18.0-preview.18
-    created: "2026-12-02T07:54:27.158938428Z"
+    created: "2026-12-02T08:01:57.406424854Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -4128,7 +4128,7 @@ entries:
     version: 0.4.39
   - apiVersion: v2
     appVersion: 1.18.0-preview.17
-    created: "2026-12-02T07:54:27.156098898Z"
+    created: "2026-12-02T08:01:57.403326165Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -4159,7 +4159,7 @@ entries:
     version: 0.4.38
   - apiVersion: v2
     appVersion: 1.18.0-preview.17
-    created: "2026-12-02T07:54:27.152857467Z"
+    created: "2026-12-02T08:01:57.400456338Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -4190,7 +4190,7 @@ entries:
     version: 0.4.37
   - apiVersion: v2
     appVersion: 1.18.0-preview.17
-    created: "2026-12-02T07:54:27.150175322Z"
+    created: "2026-12-02T08:01:57.397823896Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -4221,7 +4221,7 @@ entries:
     version: 0.4.36
   - apiVersion: v2
     appVersion: 1.18.0-preview.176
-    created: "2026-12-02T07:54:27.147408671Z"
+    created: "2026-12-02T08:01:57.394445308Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -4252,7 +4252,7 @@ entries:
     version: 0.4.35
   - apiVersion: v2
     appVersion: 1.18.0-preview.16
-    created: "2026-12-02T07:54:27.143972108Z"
+    created: "2026-12-02T08:01:57.391635682Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -4283,7 +4283,7 @@ entries:
     version: 0.4.34
   - apiVersion: v2
     appVersion: 1.18.0-preview.16
-    created: "2026-12-02T07:54:27.141311395Z"
+    created: "2026-12-02T08:01:57.388855891Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -4314,7 +4314,7 @@ entries:
     version: 0.4.33
   - apiVersion: v2
     appVersion: 1.18.0-preview.15
-    created: "2026-12-02T07:54:27.138585766Z"
+    created: "2026-12-02T08:01:57.385386631Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -4345,7 +4345,7 @@ entries:
     version: 0.4.32
   - apiVersion: v2
     appVersion: 1.18.0-preview.14
-    created: "2026-12-02T07:54:27.135321004Z"
+    created: "2026-12-02T08:01:57.382789103Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -4376,7 +4376,7 @@ entries:
     version: 0.4.31
   - apiVersion: v2
     appVersion: 1.18.0-preview.13
-    created: "2026-12-02T07:54:27.132655545Z"
+    created: "2026-12-02T08:01:57.379754152Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -4407,7 +4407,7 @@ entries:
     version: 0.4.30
   - apiVersion: v2
     appVersion: 1.18.0-preview.12
-    created: "2026-12-02T07:54:27.127352503Z"
+    created: "2026-12-02T08:01:57.374827119Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -4438,7 +4438,7 @@ entries:
     version: 0.4.29
   - apiVersion: v2
     appVersion: 1.18.0-preview.11
-    created: "2026-12-02T07:54:27.124630799Z"
+    created: "2026-12-02T08:01:57.371638139Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -4469,7 +4469,7 @@ entries:
     version: 0.4.28
   - apiVersion: v2
     appVersion: 1.18.0-preview.11
-    created: "2026-12-02T07:54:27.121403635Z"
+    created: "2026-12-02T08:01:57.369033474Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -4500,7 +4500,7 @@ entries:
     version: 0.4.27
   - apiVersion: v2
     appVersion: 1.18.0-preview.10
-    created: "2026-12-02T07:54:27.118711034Z"
+    created: "2026-12-02T08:01:57.366358208Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -4526,7 +4526,7 @@ entries:
     version: 0.4.26
   - apiVersion: v2
     appVersion: 1.18.0-preview.10
-    created: "2026-12-02T07:54:27.115449518Z"
+    created: "2026-12-02T08:01:57.362653326Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -4552,7 +4552,7 @@ entries:
     version: 0.4.25
   - apiVersion: v2
     appVersion: 1.18.0-preview.9
-    created: "2026-12-02T07:54:27.112744439Z"
+    created: "2026-12-02T08:01:57.359698374Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -4578,7 +4578,7 @@ entries:
     version: 0.4.24
   - apiVersion: v2
     appVersion: 1.18.0-preview.8
-    created: "2026-12-02T07:54:27.109944238Z"
+    created: "2026-12-02T08:01:57.3552812Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -4604,7 +4604,7 @@ entries:
     version: 0.4.23
   - apiVersion: v2
     appVersion: 1.18.0-preview.7
-    created: "2026-12-02T07:54:27.106495166Z"
+    created: "2026-12-02T08:01:57.350976369Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -4630,7 +4630,7 @@ entries:
     version: 0.4.22
   - apiVersion: v2
     appVersion: 1.18.0-preview.6
-    created: "2026-12-02T07:54:27.103784439Z"
+    created: "2026-12-02T08:01:57.346960881Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -4656,7 +4656,7 @@ entries:
     version: 0.4.21
   - apiVersion: v2
     appVersion: 1.18.0-preview.6
-    created: "2026-12-02T07:54:27.10107951Z"
+    created: "2026-12-02T08:01:57.342420205Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -4682,7 +4682,7 @@ entries:
     version: 0.4.20
   - apiVersion: v2
     appVersion: 1.18.0-preview.6
-    created: "2026-12-02T07:54:27.095901991Z"
+    created: "2026-12-02T08:01:57.338129592Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -4708,7 +4708,7 @@ entries:
     version: 0.4.19
   - apiVersion: v2
     appVersion: 1.18.0-preview.6
-    created: "2026-12-02T07:54:27.093185154Z"
+    created: "2026-12-02T08:01:57.334793563Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -4734,7 +4734,7 @@ entries:
     version: 0.4.18
   - apiVersion: v2
     appVersion: 1.18.0-preview.6
-    created: "2026-12-02T07:54:27.089423545Z"
+    created: "2026-12-02T08:01:57.332175233Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -4760,7 +4760,7 @@ entries:
     version: 0.4.17
   - apiVersion: v2
     appVersion: 1.18.0-preview.6
-    created: "2026-12-02T07:54:27.086997013Z"
+    created: "2026-12-02T08:01:57.329816864Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -4786,7 +4786,7 @@ entries:
     version: 0.4.16
   - apiVersion: v2
     appVersion: 1.18.0-preview.6
-    created: "2026-12-02T07:54:27.084595328Z"
+    created: "2026-12-02T08:01:57.326846792Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -4812,7 +4812,7 @@ entries:
     version: 0.4.15
   - apiVersion: v2
     appVersion: 1.18.0-preview.4
-    created: "2026-12-02T07:54:27.08156327Z"
+    created: "2026-12-02T08:01:57.324599949Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -4838,7 +4838,7 @@ entries:
     version: 0.4.13
   - apiVersion: v2
     appVersion: 1.18.0-preview.3
-    created: "2026-12-02T07:54:27.079414404Z"
+    created: "2026-12-02T08:01:57.322470174Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -4864,7 +4864,7 @@ entries:
     version: 0.4.12
   - apiVersion: v2
     appVersion: 1.18.0-preview.3
-    created: "2026-12-02T07:54:27.077215332Z"
+    created: "2026-12-02T08:01:57.319478907Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -4890,7 +4890,7 @@ entries:
     version: 0.4.11
   - apiVersion: v2
     appVersion: 1.18.0-preview.3
-    created: "2026-12-02T07:54:27.074295087Z"
+    created: "2026-12-02T08:01:57.317382003Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -4916,7 +4916,7 @@ entries:
     version: 0.4.10
   - apiVersion: v2
     appVersion: 1.18.0-preview.3
-    created: "2026-12-02T07:54:27.202895394Z"
+    created: "2026-12-02T08:01:57.449546732Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -4942,7 +4942,7 @@ entries:
     version: 0.4.9
   - apiVersion: v2
     appVersion: 1.18.0-preview.3
-    created: "2026-12-02T07:54:27.200146114Z"
+    created: "2026-12-02T08:01:57.447477619Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -4968,7 +4968,7 @@ entries:
     version: 0.4.8
   - apiVersion: v2
     appVersion: v1.18.0-preview.3
-    created: "2026-12-02T07:54:27.197970548Z"
+    created: "2026-12-02T08:01:57.445358457Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -4994,7 +4994,7 @@ entries:
     version: 0.4.7
   - apiVersion: v2
     appVersion: 1.17.9
-    created: "2026-12-02T07:54:27.195805537Z"
+    created: "2026-12-02T08:01:57.442362071Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -5020,7 +5020,7 @@ entries:
     version: 0.4.6
   - apiVersion: v2
     appVersion: 1.17.9
-    created: "2026-12-02T07:54:27.193436872Z"
+    created: "2026-12-02T08:01:57.440266943Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -5046,7 +5046,7 @@ entries:
     version: 0.4.5
   - apiVersion: v2
     appVersion: 1.17.9
-    created: "2026-12-02T07:54:27.161043879Z"
+    created: "2026-12-02T08:01:57.408513706Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -5072,7 +5072,7 @@ entries:
     version: 0.4.4
   - apiVersion: v2
     appVersion: 1.17.8
-    created: "2026-12-02T07:54:27.129471224Z"
+    created: "2026-12-02T08:01:57.376891985Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -5098,7 +5098,7 @@ entries:
     version: 0.4.3
   - apiVersion: v2
     appVersion: 1.17.7
-    created: "2026-12-02T07:54:27.09807318Z"
+    created: "2026-12-02T08:01:57.340212805Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -5124,7 +5124,7 @@ entries:
     version: 0.4.2
   - apiVersion: v2
     appVersion: 1.17.6
-    created: "2026-12-02T07:54:27.070496542Z"
+    created: "2026-12-02T08:01:57.31533662Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -5150,7 +5150,7 @@ entries:
     version: 0.4.1
   - apiVersion: v2
     appVersion: 1.17.5
-    created: "2026-12-02T07:54:27.066785838Z"
+    created: "2026-12-02T08:01:57.313232755Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -5176,7 +5176,7 @@ entries:
     version: 0.4.0
   - apiVersion: v2
     appVersion: 1.17.5
-    created: "2026-12-02T07:54:27.062954443Z"
+    created: "2026-12-02T08:01:57.310314047Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -5202,7 +5202,7 @@ entries:
     version: 0.3.5
   - apiVersion: v2
     appVersion: 1.17.3
-    created: "2026-12-02T07:54:27.05947487Z"
+    created: "2026-12-02T08:01:57.308205866Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -5228,7 +5228,7 @@ entries:
     version: 0.3.3
   - apiVersion: v2
     appVersion: 1.17.2
-    created: "2026-12-02T07:54:27.057364201Z"
+    created: "2026-12-02T08:01:57.306112872Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -5254,7 +5254,7 @@ entries:
     version: 0.3.2
   - apiVersion: v2
     appVersion: 1.17.1
-    created: "2026-12-02T07:54:27.055214364Z"
+    created: "2026-12-02T08:01:57.303170108Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -5280,7 +5280,7 @@ entries:
     version: 0.3.1
   - apiVersion: v2
     appVersion: 1.17.0
-    created: "2026-12-02T07:54:27.052864417Z"
+    created: "2026-12-02T08:01:57.301093036Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -5306,7 +5306,7 @@ entries:
     version: 0.3.0
   - apiVersion: v2
     appVersion: 1.17.0-preview.6
-    created: "2026-12-02T07:54:27.049953539Z"
+    created: "2026-12-02T08:01:57.29891553Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -5332,7 +5332,7 @@ entries:
     version: 0.2.6
   - apiVersion: v2
     appVersion: 1.17.0-preview.5
-    created: "2026-12-02T07:54:27.047853406Z"
+    created: "2026-12-02T08:01:57.296255376Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -5358,7 +5358,7 @@ entries:
     version: 0.2.5
   - apiVersion: v2
     appVersion: 1.17.0-preview.5
-    created: "2026-12-02T07:54:27.045658761Z"
+    created: "2026-12-02T08:01:57.294248845Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -5384,7 +5384,7 @@ entries:
     version: 0.2.4
   - apiVersion: v2
     appVersion: 1.17.0-preview.4
-    created: "2026-12-02T07:54:27.042805591Z"
+    created: "2026-12-02T08:01:57.29216223Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -5410,7 +5410,7 @@ entries:
     version: 0.2.3
   - apiVersion: v2
     appVersion: 1.17.0-preview.2
-    created: "2026-12-02T07:54:27.040658257Z"
+    created: "2026-12-02T08:01:57.289392905Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -5436,7 +5436,7 @@ entries:
     version: 0.2.2
   - apiVersion: v2
     appVersion: 1.17.0
-    created: "2026-12-02T07:54:27.038514569Z"
+    created: "2026-12-02T08:01:57.287320823Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -5462,7 +5462,7 @@ entries:
     version: 0.2.1
   - apiVersion: v2
     appVersion: 1.17.0
-    created: "2026-12-02T07:54:27.036173175Z"
+    created: "2026-12-02T08:01:57.285268015Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -5488,7 +5488,7 @@ entries:
     version: 0.2.0
   - apiVersion: v2
     appVersion: 1.17.0
-    created: "2026-12-02T07:54:26.934925206Z"
+    created: "2026-12-02T08:01:57.191594078Z"
     dependencies:
     - condition: cluster.enabled
       name: cluster
@@ -5518,7 +5518,7 @@ entries:
         .appVersion }}
     apiVersion: v2
     appVersion: 0.1.3
-    created: "2026-12-02T07:54:27.256095313Z"
+    created: "2026-12-02T08:01:57.491471326Z"
     description: A Helm chart for deploying the KtrlPlane HTTP Query Kubernetes operator
     digest: d4ea25c4f14a62d5e791f41743e3d1d55fdd67389467fdee17a541da111374b2
     home: https://github.com/konnektr-io/http-query-operator
@@ -5542,7 +5542,7 @@ entries:
         .appVersion }}
     apiVersion: v2
     appVersion: 0.1.3
-    created: "2026-12-02T07:54:27.25586609Z"
+    created: "2026-12-02T08:01:57.491216242Z"
     description: A Helm chart for deploying the KtrlPlane HTTP Query Kubernetes operator
     digest: 3f919f3c2ade7d55a8f9d48858e9b561beb569018c42984d32588ecf1046f710
     home: https://github.com/konnektr-io/http-query-operator
@@ -5566,7 +5566,7 @@ entries:
         .appVersion }}
     apiVersion: v2
     appVersion: 0.1.3
-    created: "2026-12-02T07:54:27.255569907Z"
+    created: "2026-12-02T08:01:57.490947607Z"
     description: A Helm chart for deploying the KtrlPlane HTTP Query Kubernetes operator
     digest: c50f6fcf90db765cf536fbaed52813884ddcd28c01bfe460b4c5713889ca9c3e
     home: https://github.com/konnektr-io/http-query-operator
@@ -5590,7 +5590,7 @@ entries:
         .appVersion }}
     apiVersion: v2
     appVersion: 0.1.2
-    created: "2026-12-02T07:54:27.255275336Z"
+    created: "2026-12-02T08:01:57.49067731Z"
     description: A Helm chart for deploying the KtrlPlane HTTP Query Kubernetes operator
     digest: 377e458b7f24269476efffa773046a09718a5afa5a583c4c19249a2fdc02ca54
     home: https://github.com/konnektr-io/http-query-operator
@@ -5614,7 +5614,7 @@ entries:
         .appVersion }}
     apiVersion: v2
     appVersion: 0.1.1
-    created: "2026-12-02T07:54:27.254958892Z"
+    created: "2026-12-02T08:01:57.490392392Z"
     description: A Helm chart for deploying the KtrlPlane HTTP Query Kubernetes operator
     digest: db2ad81f8b557047f7ec4f5a5c2e87c7fc53c6301a1137005aae031df1c3027f
     home: https://github.com/konnektr-io/http-query-operator
@@ -5638,7 +5638,7 @@ entries:
         .appVersion }}
     apiVersion: v2
     appVersion: 0.1.0
-    created: "2026-12-02T07:54:27.254666955Z"
+    created: "2026-12-02T08:01:57.490105247Z"
     description: A Helm chart for deploying the KtrlPlane HTTP Query Kubernetes operator
     digest: 396f0f5650c4347041f31e371f9683a838b4bdb45a129ab38a409a36b446d875
     home: https://github.com/konnektr-io/http-query-operator
@@ -5662,7 +5662,7 @@ entries:
         .appVersion }}
     apiVersion: v2
     appVersion: 0.1.0
-    created: "2026-12-02T07:54:27.25435619Z"
+    created: "2026-12-02T08:01:57.489830934Z"
     description: A Helm chart for deploying the KtrlPlane HTTP Query Kubernetes operator
     digest: 36c3e17369a859c1a923073f11ac3ad4f0de381003d19ad9b0eb6d6927158216
     home: https://github.com/konnektr-io/http-query-operator
@@ -5684,7 +5684,7 @@ entries:
   ktrlplane:
   - apiVersion: v2
     appVersion: 0.3.10
-    created: "2026-12-02T07:54:27.406823474Z"
+    created: "2026-12-02T08:01:57.605489389Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -5692,7 +5692,7 @@ entries:
       version: 0.11.2
     description: Helm chart for deploying the ktrlplane solution (backend, frontend,
       PostgreSQL)
-    digest: 16935c6984d4183f6bb8f97c4ecbc18bf1f7640e6a6ccdb29858b84efd353c95
+    digest: 64920d4339bdbc7d2316ec03b6c8823d4d7b14360c3aabd643a2f270d1a1c614
     home: https://docs.konnektr.io/docs/ktrlplane
     maintainers:
     - email: info@konnektr.io
@@ -5709,7 +5709,7 @@ entries:
     version: 0.3.88
   - apiVersion: v2
     appVersion: 0.3.10
-    created: "2026-12-02T07:54:27.405316188Z"
+    created: "2026-12-02T08:01:57.60475688Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -5734,7 +5734,7 @@ entries:
     version: 0.3.87
   - apiVersion: v2
     appVersion: 0.3.10
-    created: "2026-12-02T07:54:27.403782863Z"
+    created: "2026-12-02T08:01:57.603983286Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -5759,7 +5759,7 @@ entries:
     version: 0.3.86
   - apiVersion: v2
     appVersion: 0.3.10
-    created: "2026-12-02T07:54:27.402338261Z"
+    created: "2026-12-02T08:01:57.603224362Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -5784,7 +5784,7 @@ entries:
     version: 0.3.85
   - apiVersion: v2
     appVersion: 0.3.10
-    created: "2026-12-02T07:54:27.400880189Z"
+    created: "2026-12-02T08:01:57.602439154Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -5809,7 +5809,7 @@ entries:
     version: 0.3.84
   - apiVersion: v2
     appVersion: 0.3.9
-    created: "2026-12-02T07:54:27.399033615Z"
+    created: "2026-12-02T08:01:57.600938508Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -5834,7 +5834,7 @@ entries:
     version: 0.3.83
   - apiVersion: v2
     appVersion: 0.3.8
-    created: "2026-12-02T07:54:27.397000967Z"
+    created: "2026-12-02T08:01:57.60023161Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -5859,7 +5859,7 @@ entries:
     version: 0.3.82
   - apiVersion: v2
     appVersion: 0.3.7
-    created: "2026-12-02T07:54:27.39602721Z"
+    created: "2026-12-02T08:01:57.599498599Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -5884,7 +5884,7 @@ entries:
     version: 0.3.81
   - apiVersion: v2
     appVersion: 0.3.7
-    created: "2026-12-02T07:54:27.395281864Z"
+    created: "2026-12-02T08:01:57.598792779Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -5909,7 +5909,7 @@ entries:
     version: 0.3.80
   - apiVersion: v2
     appVersion: 0.3.6
-    created: "2026-12-02T07:54:27.393350413Z"
+    created: "2026-12-02T08:01:57.597221072Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -5934,7 +5934,7 @@ entries:
     version: 0.3.79
   - apiVersion: v2
     appVersion: 0.3.5
-    created: "2026-12-02T07:54:27.392567582Z"
+    created: "2026-12-02T08:01:57.596506638Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -5959,7 +5959,7 @@ entries:
     version: 0.3.78
   - apiVersion: v2
     appVersion: 0.3.4
-    created: "2026-12-02T07:54:27.391768886Z"
+    created: "2026-12-02T08:01:57.595786005Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -5984,7 +5984,7 @@ entries:
     version: 0.3.77
   - apiVersion: v2
     appVersion: 0.3.3
-    created: "2026-12-02T07:54:27.390961448Z"
+    created: "2026-12-02T08:01:57.594746465Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6009,7 +6009,7 @@ entries:
     version: 0.3.76
   - apiVersion: v2
     appVersion: 0.3.2
-    created: "2026-12-02T07:54:27.389396466Z"
+    created: "2026-12-02T08:01:57.59355927Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6034,7 +6034,7 @@ entries:
     version: 0.3.75
   - apiVersion: v2
     appVersion: 0.3.1
-    created: "2026-12-02T07:54:27.388594015Z"
+    created: "2026-12-02T08:01:57.592869565Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6059,7 +6059,7 @@ entries:
     version: 0.3.74
   - apiVersion: v2
     appVersion: 0.3.0
-    created: "2026-12-02T07:54:27.387825855Z"
+    created: "2026-12-02T08:01:57.59214899Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6084,7 +6084,7 @@ entries:
     version: 0.3.73
   - apiVersion: v2
     appVersion: 0.2.8
-    created: "2026-12-02T07:54:27.387058286Z"
+    created: "2026-12-02T08:01:57.591438104Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6109,7 +6109,7 @@ entries:
     version: 0.3.72
   - apiVersion: v2
     appVersion: 0.2.8
-    created: "2026-12-02T07:54:27.386317578Z"
+    created: "2026-12-02T08:01:57.590741Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6134,7 +6134,7 @@ entries:
     version: 0.3.71
   - apiVersion: v2
     appVersion: 0.2.7
-    created: "2026-12-02T07:54:27.385530349Z"
+    created: "2026-12-02T08:01:57.590016994Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6159,7 +6159,7 @@ entries:
     version: 0.3.70
   - apiVersion: v2
     appVersion: 0.2.6
-    created: "2026-12-02T07:54:27.383773139Z"
+    created: "2026-12-02T08:01:57.588348458Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6184,7 +6184,7 @@ entries:
     version: 0.3.69
   - apiVersion: v2
     appVersion: 0.2.5
-    created: "2026-12-02T07:54:27.382500374Z"
+    created: "2026-12-02T08:01:57.586784077Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6209,7 +6209,7 @@ entries:
     version: 0.3.68
   - apiVersion: v2
     appVersion: 0.2.4
-    created: "2026-12-02T07:54:27.380569735Z"
+    created: "2026-12-02T08:01:57.586050461Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6234,7 +6234,7 @@ entries:
     version: 0.3.67
   - apiVersion: v2
     appVersion: 0.2.3
-    created: "2026-12-02T07:54:27.37981177Z"
+    created: "2026-12-02T08:01:57.585338283Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6259,7 +6259,7 @@ entries:
     version: 0.3.66
   - apiVersion: v2
     appVersion: 0.2.2
-    created: "2026-12-02T07:54:27.379034316Z"
+    created: "2026-12-02T08:01:57.584641534Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6284,7 +6284,7 @@ entries:
     version: 0.3.65
   - apiVersion: v2
     appVersion: 0.2.1
-    created: "2026-12-02T07:54:27.378272867Z"
+    created: "2026-12-02T08:01:57.583911972Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6309,7 +6309,7 @@ entries:
     version: 0.3.64
   - apiVersion: v2
     appVersion: 0.2.0
-    created: "2026-12-02T07:54:27.377479469Z"
+    created: "2026-12-02T08:01:57.583174912Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6334,7 +6334,7 @@ entries:
     version: 0.3.63
   - apiVersion: v2
     appVersion: 0.1.5
-    created: "2026-12-02T07:54:27.376712211Z"
+    created: "2026-12-02T08:01:57.582413697Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6359,7 +6359,7 @@ entries:
     version: 0.3.62
   - apiVersion: v2
     appVersion: 0.1.4
-    created: "2026-12-02T07:54:27.375941668Z"
+    created: "2026-12-02T08:01:57.581636654Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6375,7 +6375,7 @@ entries:
     version: 0.3.61
   - apiVersion: v2
     appVersion: 0.1.3
-    created: "2026-12-02T07:54:27.375206277Z"
+    created: "2026-12-02T08:01:57.58055532Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6391,7 +6391,7 @@ entries:
     version: 0.3.60
   - apiVersion: v2
     appVersion: 0.1.2
-    created: "2026-12-02T07:54:27.373496748Z"
+    created: "2026-12-02T08:01:57.578582552Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6407,7 +6407,7 @@ entries:
     version: 0.3.59
   - apiVersion: v2
     appVersion: 0.1.1
-    created: "2026-12-02T07:54:27.372037094Z"
+    created: "2026-12-02T08:01:57.577898881Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6423,7 +6423,7 @@ entries:
     version: 0.3.58
   - apiVersion: v2
     appVersion: 0.1.0
-    created: "2026-12-02T07:54:27.370874173Z"
+    created: "2026-12-02T08:01:57.577218755Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6439,7 +6439,7 @@ entries:
     version: 0.3.57
   - apiVersion: v2
     appVersion: 0.1.0-preview.3
-    created: "2026-12-02T07:54:27.370203019Z"
+    created: "2026-12-02T08:01:57.576595538Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6455,7 +6455,7 @@ entries:
     version: 0.3.56
   - apiVersion: v2
     appVersion: v0.1.0-preview.3
-    created: "2026-12-02T07:54:27.369465826Z"
+    created: "2026-12-02T08:01:57.575929784Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6471,7 +6471,7 @@ entries:
     version: 0.3.55
   - apiVersion: v2
     appVersion: v0.1.0-preview.2
-    created: "2026-12-02T07:54:27.368724396Z"
+    created: "2026-12-02T08:01:57.575227995Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6487,7 +6487,7 @@ entries:
     version: 0.3.54
   - apiVersion: v2
     appVersion: v1.18.0-preview.3
-    created: "2026-12-02T07:54:27.367977538Z"
+    created: "2026-12-02T08:01:57.574502543Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6503,7 +6503,7 @@ entries:
     version: 0.3.53
   - apiVersion: v2
     appVersion: 0.1.0.preview.1
-    created: "2026-12-02T07:54:27.367248697Z"
+    created: "2026-12-02T08:01:57.573425236Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6519,7 +6519,7 @@ entries:
     version: 0.3.52
   - apiVersion: v2
     appVersion: 0.0.70
-    created: "2026-12-02T07:54:27.366474649Z"
+    created: "2026-12-02T08:01:57.57247234Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6535,7 +6535,7 @@ entries:
     version: 0.3.51
   - apiVersion: v2
     appVersion: 0.0.69
-    created: "2026-12-02T07:54:27.365720911Z"
+    created: "2026-12-02T08:01:57.571800841Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6551,7 +6551,7 @@ entries:
     version: 0.3.50
   - apiVersion: v2
     appVersion: 0.0.68
-    created: "2026-12-02T07:54:27.362799022Z"
+    created: "2026-12-02T08:01:57.570243845Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6567,7 +6567,7 @@ entries:
     version: 0.3.49
   - apiVersion: v2
     appVersion: 0.0.67
-    created: "2026-12-02T07:54:27.361427079Z"
+    created: "2026-12-02T08:01:57.569539899Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6583,7 +6583,7 @@ entries:
     version: 0.3.48
   - apiVersion: v2
     appVersion: 0.0.66
-    created: "2026-12-02T07:54:27.360076808Z"
+    created: "2026-12-02T08:01:57.568848597Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6599,7 +6599,7 @@ entries:
     version: 0.3.47
   - apiVersion: v2
     appVersion: 0.0.65
-    created: "2026-12-02T07:54:27.358713688Z"
+    created: "2026-12-02T08:01:57.56809582Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6615,7 +6615,7 @@ entries:
     version: 0.3.46
   - apiVersion: v2
     appVersion: 0.0.64
-    created: "2026-12-02T07:54:27.3573858Z"
+    created: "2026-12-02T08:01:57.56660822Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6631,7 +6631,7 @@ entries:
     version: 0.3.45
   - apiVersion: v2
     appVersion: 0.0.63
-    created: "2026-12-02T07:54:27.356026406Z"
+    created: "2026-12-02T08:01:57.565918928Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6647,7 +6647,7 @@ entries:
     version: 0.3.44
   - apiVersion: v2
     appVersion: 0.0.62
-    created: "2026-12-02T07:54:27.354664608Z"
+    created: "2026-12-02T08:01:57.565248591Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6663,7 +6663,7 @@ entries:
     version: 0.3.43
   - apiVersion: v2
     appVersion: 0.0.60
-    created: "2026-12-02T07:54:27.353293425Z"
+    created: "2026-12-02T08:01:57.564574505Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6679,7 +6679,7 @@ entries:
     version: 0.3.41
   - apiVersion: v2
     appVersion: 0.0.59
-    created: "2026-12-02T07:54:27.351932008Z"
+    created: "2026-12-02T08:01:57.563907023Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6695,7 +6695,7 @@ entries:
     version: 0.3.40
   - apiVersion: v2
     appVersion: 0.0.58
-    created: "2026-12-02T07:54:27.348118074Z"
+    created: "2026-12-02T08:01:57.562355913Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6711,7 +6711,7 @@ entries:
     version: 0.3.39
   - apiVersion: v2
     appVersion: 0.0.57
-    created: "2026-12-02T07:54:27.34740681Z"
+    created: "2026-12-02T08:01:57.561582974Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6727,7 +6727,7 @@ entries:
     version: 0.3.38
   - apiVersion: v2
     appVersion: 0.0.56
-    created: "2026-12-02T07:54:27.346677668Z"
+    created: "2026-12-02T08:01:57.560533592Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6743,7 +6743,7 @@ entries:
     version: 0.3.37
   - apiVersion: v2
     appVersion: 0.0.55
-    created: "2026-12-02T07:54:27.345935948Z"
+    created: "2026-12-02T08:01:57.559372743Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6759,7 +6759,7 @@ entries:
     version: 0.3.36
   - apiVersion: v2
     appVersion: 0.0.55
-    created: "2026-12-02T07:54:27.34522911Z"
+    created: "2026-12-02T08:01:57.558705468Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6775,7 +6775,7 @@ entries:
     version: 0.3.35
   - apiVersion: v2
     appVersion: 0.0.54
-    created: "2026-12-02T07:54:27.344515582Z"
+    created: "2026-12-02T08:01:57.558009021Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6791,7 +6791,7 @@ entries:
     version: 0.3.34
   - apiVersion: v2
     appVersion: 0.0.53
-    created: "2026-12-02T07:54:27.343795324Z"
+    created: "2026-12-02T08:01:57.557331671Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6807,7 +6807,7 @@ entries:
     version: 0.3.33
   - apiVersion: v2
     appVersion: 0.0.52
-    created: "2026-12-02T07:54:27.343058492Z"
+    created: "2026-12-02T08:01:57.556664691Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6823,7 +6823,7 @@ entries:
     version: 0.3.32
   - apiVersion: v2
     appVersion: 0.0.48
-    created: "2026-12-02T07:54:27.342328619Z"
+    created: "2026-12-02T08:01:57.55597241Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6839,7 +6839,7 @@ entries:
     version: 0.3.30
   - apiVersion: v2
     appVersion: 0.0.47
-    created: "2026-12-02T07:54:27.339363782Z"
+    created: "2026-12-02T08:01:57.554339227Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6855,7 +6855,7 @@ entries:
     version: 0.3.29
   - apiVersion: v2
     appVersion: 0.0.46
-    created: "2026-12-02T07:54:27.338638176Z"
+    created: "2026-12-02T08:01:57.552942883Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6871,7 +6871,7 @@ entries:
     version: 0.3.28
   - apiVersion: v2
     appVersion: 0.0.44
-    created: "2026-12-02T07:54:27.337894453Z"
+    created: "2026-12-02T08:01:57.552247032Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6887,7 +6887,7 @@ entries:
     version: 0.3.27
   - apiVersion: v2
     appVersion: 0.0.44
-    created: "2026-12-02T07:54:27.337157449Z"
+    created: "2026-12-02T08:01:57.551504006Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6903,7 +6903,7 @@ entries:
     version: 0.3.26
   - apiVersion: v2
     appVersion: 0.0.43
-    created: "2026-12-02T07:54:27.336471833Z"
+    created: "2026-12-02T08:01:57.550849003Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6919,7 +6919,7 @@ entries:
     version: 0.3.25
   - apiVersion: v2
     appVersion: 0.0.42
-    created: "2026-12-02T07:54:27.335737915Z"
+    created: "2026-12-02T08:01:57.550154082Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6935,7 +6935,7 @@ entries:
     version: 0.3.24
   - apiVersion: v2
     appVersion: 0.0.41
-    created: "2026-12-02T07:54:27.334983546Z"
+    created: "2026-12-02T08:01:57.549454178Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6951,7 +6951,7 @@ entries:
     version: 0.3.23
   - apiVersion: v2
     appVersion: 0.0.40
-    created: "2026-12-02T07:54:27.334275126Z"
+    created: "2026-12-02T08:01:57.548748786Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6967,7 +6967,7 @@ entries:
     version: 0.3.22
   - apiVersion: v2
     appVersion: 0.0.39
-    created: "2026-12-02T07:54:27.333299525Z"
+    created: "2026-12-02T08:01:57.548015101Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6983,7 +6983,7 @@ entries:
     version: 0.3.21
   - apiVersion: v2
     appVersion: 0.0.38
-    created: "2026-12-02T07:54:27.332011588Z"
+    created: "2026-12-02T08:01:57.54670312Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -6999,7 +6999,7 @@ entries:
     version: 0.3.20
   - apiVersion: v2
     appVersion: 0.0.38
-    created: "2026-12-02T07:54:27.330405063Z"
+    created: "2026-12-02T08:01:57.545042378Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7015,7 +7015,7 @@ entries:
     version: 0.3.19
   - apiVersion: v2
     appVersion: 0.0.37
-    created: "2026-12-02T07:54:27.329592126Z"
+    created: "2026-12-02T08:01:57.544400568Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7031,7 +7031,7 @@ entries:
     version: 0.3.18
   - apiVersion: v2
     appVersion: 0.0.37
-    created: "2026-12-02T07:54:27.32889937Z"
+    created: "2026-12-02T08:01:57.5437558Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7047,7 +7047,7 @@ entries:
     version: 0.3.17
   - apiVersion: v2
     appVersion: 0.0.36
-    created: "2026-12-02T07:54:27.328230599Z"
+    created: "2026-12-02T08:01:57.543107543Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7063,7 +7063,7 @@ entries:
     version: 0.3.16
   - apiVersion: v2
     appVersion: 0.0.35
-    created: "2026-12-02T07:54:27.327549239Z"
+    created: "2026-12-02T08:01:57.542455086Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7079,7 +7079,7 @@ entries:
     version: 0.3.15
   - apiVersion: v2
     appVersion: 0.0.33
-    created: "2026-12-02T07:54:27.326843352Z"
+    created: "2026-12-02T08:01:57.541771781Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7099,7 +7099,7 @@ entries:
     version: 0.3.14
   - apiVersion: v2
     appVersion: 0.0.32
-    created: "2026-12-02T07:54:27.325914322Z"
+    created: "2026-12-02T08:01:57.540321275Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7119,7 +7119,7 @@ entries:
     version: 0.3.13
   - apiVersion: v2
     appVersion: 0.0.31
-    created: "2026-12-02T07:54:27.324112795Z"
+    created: "2026-12-02T08:01:57.539302332Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7139,7 +7139,7 @@ entries:
     version: 0.3.12
   - apiVersion: v2
     appVersion: 0.0.29
-    created: "2026-12-02T07:54:27.323235352Z"
+    created: "2026-12-02T08:01:57.538473324Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7159,7 +7159,7 @@ entries:
     version: 0.3.11
   - apiVersion: v2
     appVersion: 0.0.28
-    created: "2026-12-02T07:54:27.322340172Z"
+    created: "2026-12-02T08:01:57.537641177Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7179,7 +7179,7 @@ entries:
     version: 0.3.10
   - apiVersion: v2
     appVersion: 0.0.28
-    created: "2026-12-02T07:54:27.408455807Z"
+    created: "2026-12-02T08:01:57.606348999Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7199,7 +7199,7 @@ entries:
     version: 0.3.9
   - apiVersion: v2
     appVersion: 0.0.28
-    created: "2026-12-02T07:54:27.394509408Z"
+    created: "2026-12-02T08:01:57.598053866Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7219,7 +7219,7 @@ entries:
     version: 0.3.8
   - apiVersion: v2
     appVersion: 0.0.27
-    created: "2026-12-02T07:54:27.384739436Z"
+    created: "2026-12-02T08:01:57.589284907Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7239,7 +7239,7 @@ entries:
     version: 0.3.7
   - apiVersion: v2
     appVersion: 0.0.27
-    created: "2026-12-02T07:54:27.374452459Z"
+    created: "2026-12-02T08:01:57.579437089Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7259,7 +7259,7 @@ entries:
     version: 0.3.6
   - apiVersion: v2
     appVersion: 0.0.26
-    created: "2026-12-02T07:54:27.364949907Z"
+    created: "2026-12-02T08:01:57.571111828Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7279,7 +7279,7 @@ entries:
     version: 0.3.5
   - apiVersion: v2
     appVersion: 0.0.26
-    created: "2026-12-02T07:54:27.350475047Z"
+    created: "2026-12-02T08:01:57.56321562Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7299,7 +7299,7 @@ entries:
     version: 0.3.4
   - apiVersion: v2
     appVersion: 0.0.26
-    created: "2026-12-02T07:54:27.34024456Z"
+    created: "2026-12-02T08:01:57.555249738Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7319,7 +7319,7 @@ entries:
     version: 0.3.3
   - apiVersion: v2
     appVersion: 0.0.25
-    created: "2026-12-02T07:54:27.331314594Z"
+    created: "2026-12-02T08:01:57.545870571Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7339,7 +7339,7 @@ entries:
     version: 0.3.2
   - apiVersion: v2
     appVersion: 0.0.24
-    created: "2026-12-02T07:54:27.321418152Z"
+    created: "2026-12-02T08:01:57.536776089Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7359,7 +7359,7 @@ entries:
     version: 0.3.1
   - apiVersion: v2
     appVersion: 0.0.24
-    created: "2026-12-02T07:54:27.320496803Z"
+    created: "2026-12-02T08:01:57.535881528Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7379,7 +7379,7 @@ entries:
     version: 0.3.0
   - apiVersion: v2
     appVersion: 0.0.24
-    created: "2026-12-02T07:54:27.313873856Z"
+    created: "2026-12-02T08:01:57.530783791Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7399,7 +7399,7 @@ entries:
     version: 0.2.51
   - apiVersion: v2
     appVersion: 0.0.23
-    created: "2026-12-02T07:54:27.312331618Z"
+    created: "2026-12-02T08:01:57.529959307Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7419,7 +7419,7 @@ entries:
     version: 0.2.50
   - apiVersion: v2
     appVersion: 0.0.22
-    created: "2026-12-02T07:54:27.309206871Z"
+    created: "2026-12-02T08:01:57.528306704Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7439,7 +7439,7 @@ entries:
     version: 0.2.49
   - apiVersion: v2
     appVersion: 0.0.21
-    created: "2026-12-02T07:54:27.307659194Z"
+    created: "2026-12-02T08:01:57.527068471Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7459,7 +7459,7 @@ entries:
     version: 0.2.48
   - apiVersion: v2
     appVersion: 0.0.20
-    created: "2026-12-02T07:54:27.306143205Z"
+    created: "2026-12-02T08:01:57.525846118Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7479,7 +7479,7 @@ entries:
     version: 0.2.47
   - apiVersion: v2
     appVersion: 0.0.19
-    created: "2026-12-02T07:54:27.304356255Z"
+    created: "2026-12-02T08:01:57.525070117Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7499,7 +7499,7 @@ entries:
     version: 0.2.46
   - apiVersion: v2
     appVersion: 0.0.18
-    created: "2026-12-02T07:54:27.303085373Z"
+    created: "2026-12-02T08:01:57.524293228Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7519,7 +7519,7 @@ entries:
     version: 0.2.45
   - apiVersion: v2
     appVersion: 0.0.18
-    created: "2026-12-02T07:54:27.302234349Z"
+    created: "2026-12-02T08:01:57.523501185Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7539,7 +7539,7 @@ entries:
     version: 0.2.44
   - apiVersion: v2
     appVersion: 0.0.17
-    created: "2026-12-02T07:54:27.301314653Z"
+    created: "2026-12-02T08:01:57.522725098Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7559,7 +7559,7 @@ entries:
     version: 0.2.43
   - apiVersion: v2
     appVersion: 0.0.16
-    created: "2026-12-02T07:54:27.300351652Z"
+    created: "2026-12-02T08:01:57.5218671Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7579,7 +7579,7 @@ entries:
     version: 0.2.42
   - apiVersion: v2
     appVersion: 0.0.15
-    created: "2026-12-02T07:54:27.29930125Z"
+    created: "2026-12-02T08:01:57.520938703Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7599,7 +7599,7 @@ entries:
     version: 0.2.41
   - apiVersion: v2
     appVersion: 0.0.14
-    created: "2026-12-02T07:54:27.29831919Z"
+    created: "2026-12-02T08:01:57.519261041Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7619,7 +7619,7 @@ entries:
     version: 0.2.40
   - apiVersion: v2
     appVersion: 0.0.14
-    created: "2026-12-02T07:54:27.294561771Z"
+    created: "2026-12-02T08:01:57.51754685Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7639,7 +7639,7 @@ entries:
     version: 0.2.39
   - apiVersion: v2
     appVersion: 0.0.13
-    created: "2026-12-02T07:54:27.293033524Z"
+    created: "2026-12-02T08:01:57.516780312Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7659,7 +7659,7 @@ entries:
     version: 0.2.38
   - apiVersion: v2
     appVersion: 0.0.13
-    created: "2026-12-02T07:54:27.291521391Z"
+    created: "2026-12-02T08:01:57.5159969Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7679,7 +7679,7 @@ entries:
     version: 0.2.37
   - apiVersion: v2
     appVersion: 0.0.12
-    created: "2026-12-02T07:54:27.28995067Z"
+    created: "2026-12-02T08:01:57.515199534Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7699,7 +7699,7 @@ entries:
     version: 0.2.36
   - apiVersion: v2
     appVersion: 0.0.11
-    created: "2026-12-02T07:54:27.288504866Z"
+    created: "2026-12-02T08:01:57.514425153Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7719,7 +7719,7 @@ entries:
     version: 0.2.34
   - apiVersion: v2
     appVersion: 0.0.11
-    created: "2026-12-02T07:54:27.286936799Z"
+    created: "2026-12-02T08:01:57.512881339Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7739,7 +7739,7 @@ entries:
     version: 0.2.32
   - apiVersion: v2
     appVersion: 0.0.10
-    created: "2026-12-02T07:54:27.285374991Z"
+    created: "2026-12-02T08:01:57.512104932Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7759,7 +7759,7 @@ entries:
     version: 0.2.31
   - apiVersion: v2
     appVersion: 0.0.10
-    created: "2026-12-02T07:54:27.283781576Z"
+    created: "2026-12-02T08:01:57.511332742Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7779,7 +7779,7 @@ entries:
     version: 0.2.30
   - apiVersion: v2
     appVersion: 0.0.9
-    created: "2026-12-02T07:54:27.279021041Z"
+    created: "2026-12-02T08:01:57.509559199Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7799,7 +7799,7 @@ entries:
     version: 0.2.29
   - apiVersion: v2
     appVersion: 0.0.8
-    created: "2026-12-02T07:54:27.277505954Z"
+    created: "2026-12-02T08:01:57.508755565Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7819,7 +7819,7 @@ entries:
     version: 0.2.28
   - apiVersion: v2
     appVersion: 0.0.7
-    created: "2026-12-02T07:54:27.27594662Z"
+    created: "2026-12-02T08:01:57.507128257Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7839,7 +7839,7 @@ entries:
     version: 0.2.27
   - apiVersion: v2
     appVersion: 0.0.6
-    created: "2026-12-02T07:54:27.274418843Z"
+    created: "2026-12-02T08:01:57.506337326Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7859,7 +7859,7 @@ entries:
     version: 0.2.26
   - apiVersion: v2
     appVersion: 0.0.6
-    created: "2026-12-02T07:54:27.272831858Z"
+    created: "2026-12-02T08:01:57.505544555Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7879,7 +7879,7 @@ entries:
     version: 0.2.25
   - apiVersion: v2
     appVersion: 0.0.5
-    created: "2026-12-02T07:54:27.271285854Z"
+    created: "2026-12-02T08:01:57.50478842Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7899,7 +7899,7 @@ entries:
     version: 0.2.24
   - apiVersion: v2
     appVersion: 0.0.5
-    created: "2026-12-02T07:54:27.269707281Z"
+    created: "2026-12-02T08:01:57.504013499Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7919,7 +7919,7 @@ entries:
     version: 0.2.23
   - apiVersion: v2
     appVersion: 0.0.4
-    created: "2026-12-02T07:54:27.267781774Z"
+    created: "2026-12-02T08:01:57.50322172Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7939,7 +7939,7 @@ entries:
     version: 0.2.22
   - apiVersion: v2
     appVersion: 0.0.3
-    created: "2026-12-02T07:54:27.266967606Z"
+    created: "2026-12-02T08:01:57.502420172Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7959,7 +7959,7 @@ entries:
     version: 0.2.21
   - apiVersion: v2
     appVersion: 0.0.3
-    created: "2026-12-02T07:54:27.266114099Z"
+    created: "2026-12-02T08:01:57.501282913Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7979,7 +7979,7 @@ entries:
     version: 0.2.20
   - apiVersion: v2
     appVersion: 0.0.3
-    created: "2026-12-02T07:54:27.26529972Z"
+    created: "2026-12-02T08:01:57.499921788Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -7999,7 +7999,7 @@ entries:
     version: 0.2.19
   - apiVersion: v2
     appVersion: 0.0.2
-    created: "2026-12-02T07:54:27.264456508Z"
+    created: "2026-12-02T08:01:57.499133955Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -8019,7 +8019,7 @@ entries:
     version: 0.2.18
   - apiVersion: v2
     appVersion: 0.0.2
-    created: "2026-12-02T07:54:27.263568508Z"
+    created: "2026-12-02T08:01:57.49833877Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -8039,7 +8039,7 @@ entries:
     version: 0.2.17
   - apiVersion: v2
     appVersion: 0.0.2
-    created: "2026-12-02T07:54:27.262605357Z"
+    created: "2026-12-02T08:01:57.497520253Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -8059,7 +8059,7 @@ entries:
     version: 0.2.16
   - apiVersion: v2
     appVersion: 0.0.2
-    created: "2026-12-02T07:54:27.261646782Z"
+    created: "2026-12-02T08:01:57.496739815Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -8079,7 +8079,7 @@ entries:
     version: 0.2.15
   - apiVersion: v2
     appVersion: latest
-    created: "2026-12-02T07:54:27.259782612Z"
+    created: "2026-12-02T08:01:57.495934377Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -8099,7 +8099,7 @@ entries:
     version: 0.2.10
   - apiVersion: v2
     appVersion: latest
-    created: "2026-12-02T07:54:27.319547462Z"
+    created: "2026-12-02T08:01:57.534959704Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -8119,7 +8119,7 @@ entries:
     version: 0.2.9
   - apiVersion: v2
     appVersion: latest
-    created: "2026-12-02T07:54:27.31867021Z"
+    created: "2026-12-02T08:01:57.533146583Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -8139,7 +8139,7 @@ entries:
     version: 0.2.8
   - apiVersion: v2
     appVersion: latest
-    created: "2026-12-02T07:54:27.31739089Z"
+    created: "2026-12-02T08:01:57.532372679Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -8159,7 +8159,7 @@ entries:
     version: 0.2.7
   - apiVersion: v2
     appVersion: latest
-    created: "2026-12-02T07:54:27.315456074Z"
+    created: "2026-12-02T08:01:57.531569663Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -8179,7 +8179,7 @@ entries:
     version: 0.2.6
   - apiVersion: v2
     appVersion: latest
-    created: "2026-12-02T07:54:27.310754217Z"
+    created: "2026-12-02T08:01:57.529155327Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -8199,7 +8199,7 @@ entries:
     version: 0.2.5
   - apiVersion: v2
     appVersion: latest
-    created: "2026-12-02T07:54:27.29721718Z"
+    created: "2026-12-02T08:01:57.518481301Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -8219,7 +8219,7 @@ entries:
     version: 0.2.4
   - apiVersion: v2
     appVersion: latest
-    created: "2026-12-02T07:54:27.28167252Z"
+    created: "2026-12-02T08:01:57.510537585Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -8239,7 +8239,7 @@ entries:
     version: 0.2.3
   - apiVersion: v2
     appVersion: latest
-    created: "2026-12-02T07:54:27.258949885Z"
+    created: "2026-12-02T08:01:57.495078112Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -8259,7 +8259,7 @@ entries:
     version: 0.2.1
   - apiVersion: v2
     appVersion: latest
-    created: "2026-12-02T07:54:27.257992943Z"
+    created: "2026-12-02T08:01:57.493289245Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -8279,7 +8279,7 @@ entries:
     version: 0.2.0
   - apiVersion: v2
     appVersion: latest
-    created: "2026-12-02T07:54:27.257015751Z"
+    created: "2026-12-02T08:01:57.492356456Z"
     dependencies:
     - condition: db-query-operator.enabled
       name: db-query-operator
@@ -8300,9 +8300,9 @@ entries:
   porkbun-webhook:
   - apiVersion: v1
     appVersion: "1.0"
-    created: "2026-12-02T07:54:27.408846712Z"
+    created: "2026-12-02T08:01:57.606537628Z"
     description: A Porkbun solver for Cert Manager.
-    digest: c879a2eb161c39be20ef20e92404e18c3076421483cf801df1434810326b04dd
+    digest: 5fef4bb8c93614d02bc3874cf706317f81b62d6e3065617ba3d8967fb6608d8c
     maintainers:
     - email: info@konnektr.io
       name: Konnektr.io
@@ -8313,4 +8313,4 @@ entries:
     urls:
     - https://charts.konnektr.io/porkbun-webhook-0.1.5.tgz
     version: 0.1.5
-generated: "2026-12-02T07:54:26.820494622Z"
+generated: "2026-12-02T08:01:57.078014081Z"
