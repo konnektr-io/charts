@@ -18,8 +18,8 @@ keywords:
   - semantic-graph
   - knowledge-graph
   - cloudnativepg
-version: 0.16.3
-appVersion: "1.30.0"
+version: 0.16.4
+appVersion: "1.30.1"
 dependencies:
   - name: cluster
     version: "0.7.0"
