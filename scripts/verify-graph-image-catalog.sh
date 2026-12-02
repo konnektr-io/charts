@@ -159,6 +159,25 @@ else
   bad "an unguarded postgis statement is in the SQL list: that fails the bootstrap of the default age-pgvector image"
 fi
 
+# konnektr-io/charts#14: CloudNativePG hands postInitApplicationSQL to the initdb Job as
+# a CLI flag and re-parses it inside the instance manager (`shellquote.Join`/`Split`).
+# That round trip reduces `$$` to a single `$`, so `DO $$ … END $$;` reaches the server as
+# `DO $ … END $;` and initdb aborts with 42601 — every NEW cluster stays in "Setting up
+# primary" and never bootstraps. A NAMED dollar tag is carried verbatim, so assert the tag
+# exists, is named, and opens and closes identically.
+do_stmt="$(printf '%s\n' "$sql" | sed -n 's/^ *- \(DO .*\)$/\1/p')"
+tag_open="$(printf '%s' "$do_stmt" | sed -n 's/^DO \(\$[A-Za-z_][A-Za-z0-9_]*\$\) .*$/\1/p')"
+tag_close="$(printf '%s' "$do_stmt" | sed -n 's/.* END \(\$[A-Za-z_][A-Za-z0-9_]*\$\);$/\1/p')"
+if [[ -z "$do_stmt" ]]; then
+  bad "the guarded extension statement is missing from the bootstrap SQL"
+elif [[ "$do_stmt" == *'$$'* ]]; then
+  bad "the guarded statement uses \$\$ — CloudNativePG's flag round trip reduces it to '\$' and initdb fails with 42601; use a named tag (\$body\$)"
+elif [[ -z "$tag_open" || "$tag_open" != "$tag_close" ]]; then
+  bad "the guarded statement's dollar tag does not open and close with the same named tag ('$tag_open' … '$tag_close')"
+else
+  ok "the guarded statement is dollar-quoted with a named tag ($tag_open), which survives CNPG's flag round trip"
+fi
+
 echo "== the AGE upgrade path is documented, and stays true"
 # Guards the doc-drift in konnektr-io/cnpg-age-containers#6: for months the README told
 # operators an AGE release change is a backup-and-restore, because the images shipped no
