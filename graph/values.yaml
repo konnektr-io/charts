@@ -399,10 +399,23 @@ cluster:
       # by `cluster.imageCatalog` is an `age-pgvector*` build, so both must be
       # there — a wrong image should fail loudly at bootstrap rather than come up
       # without vector search.
+      #
+      # The guarded statement uses the NAMED dollar tag `$body$`, never `$$`.
+      # CloudNativePG carries `postInitApplicationSQL` through its CLI flag
+      # arguments — `shellquote.Join` into `<cluster>-initdb`'s
+      # `--post-init-application-sql`, `shellquote.Split` back in the instance
+      # manager — and that round trip collapses a `$$` pair to a single `$`, so
+      # the server receives `DO $ DECLARE … END $;` and `initdb` aborts with
+      # `42601 syntax error at or near "$"` (every NEW cluster at chart >= 0.16).
+      # A named tag survives verbatim (verified on operator 1.30.0, and it is the
+      # workaround upstream recommends in cloudnative-pg#4042). Do not "tidy" this
+      # back to `$$` — the PL/pgSQL body reads naturally that way, and it is
+      # exactly the form the operator cannot carry. `scripts/verify-graph-image-catalog.sh`
+      # fails the build if this regresses.
       postInitApplicationSQL:
         - CREATE EXTENSION vector SCHEMA public;
         - CREATE EXTENSION age;
-        - "DO $$ DECLARE e text; BEGIN FOR e IN SELECT unnest(ARRAY['postgis','postgis_topology','fuzzystrmatch','postgis_tiger_geocoder','timescaledb']) LOOP BEGIN EXECUTE 'CREATE EXTENSION IF NOT EXISTS ' || quote_ident(e); RAISE NOTICE 'konnektr graph - extension % enabled', e; EXCEPTION WHEN OTHERS THEN RAISE NOTICE 'konnektr graph - extension % not available in this image, skipped (%)', e, SQLERRM; END; END LOOP; END $$;"
+        - "DO $body$ DECLARE e text; BEGIN FOR e IN SELECT unnest(ARRAY['postgis','postgis_topology','fuzzystrmatch','postgis_tiger_geocoder','timescaledb']) LOOP BEGIN EXECUTE 'CREATE EXTENSION IF NOT EXISTS ' || quote_ident(e); RAISE NOTICE 'konnektr graph - extension % enabled', e; EXCEPTION WHEN OTHERS THEN RAISE NOTICE 'konnektr graph - extension % not available in this image, skipped (%)', e, SQLERRM; END; END LOOP; END $body$;"
         - GRANT SELECT ON ag_catalog.ag_graph TO app;
         - GRANT USAGE ON SCHEMA ag_catalog TO app;
         - ALTER USER app REPLICATION;

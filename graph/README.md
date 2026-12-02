@@ -210,6 +210,19 @@ between image variants never requires replacing this list — values lists
 replace, they do not merge, so an overridden copy would silently stop receiving
 chart fixes.
 
+The guarded statement is dollar-quoted with a **named tag** (`DO $body$ … END
+$body$;`), never `$$`. CloudNativePG passes `postInitApplicationSQL` to the
+`initdb` Job as a CLI flag and re-parses it inside the instance manager, and that
+`shellquote` round trip collapses a `$$` pair into a single `$` — the server then
+receives `DO $ DECLARE … END $;` and `initdb` aborts with `42601 syntax error at
+or near "$"`, leaving the cluster in `Setting up primary` forever (charts 0.16.0
+through 0.16.2 shipped it that way; a named tag survives verbatim, and is the
+workaround upstream recommends in
+[cloudnative-pg#4042](https://github.com/cloudnative-pg/cloudnative-pg/issues/4042)).
+Keep the tag when overriding this list: `$$` works in `psql`, but not through
+this flag. If you need `postInitApplicationSQLRefs` instead, the same statement is
+fine there — a Secret/ConfigMap reference bypasses the quoting path entirely.
+
 Notable consequences:
 
 - `vector` and `age` stay unguarded: every supported image ships them, and a
