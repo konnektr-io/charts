@@ -61,7 +61,7 @@ helm install my-webhook oci://ghcr.io/konnektr-io/charts/porkbun-webhook
 ```
 
 Pin a specific version with `--version`, e.g. `helm install my-graph
-oci://ghcr.io/konnektr-io/charts/graph --version 0.16.7`.
+oci://ghcr.io/konnektr-io/charts/graph --version 0.16.8`.
 
 ### Benefits of OCI Method
 
