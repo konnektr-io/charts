@@ -55,6 +55,12 @@ jobs:
       - name: Verify graph AGE image catalogs
         run: ./scripts/verify-graph-image-catalog.sh
 
+      # The render also cannot see whether the rendered pods pass Pod Security
+      # Admission; assert the API/Events securityContext defaults. See
+      # konnektr-io/charts#143.
+      - name: Verify graph pod security contexts
+        run: ./scripts/verify-graph-security-context.sh
+
     # This job should run before packaging and publishing
     # If it fails, the workflow will not continue
 

@@ -22,16 +22,24 @@ api:
   # For more information checkout: https://kubernetes.io/docs/concepts/overview/working-with-objects/labels/
   podLabels: {}
 
-  podSecurityContext: {}
-    # fsGroup: 2000
+  # Pod-level security context. Restricted Pod Security Standard compliant by default;
+  # override to add e.g. `fsGroup` or a numeric `runAsUser` if a consumer needs it.
+  podSecurityContext:
+    runAsNonRoot: true
+    seccompProfile:
+      type: RuntimeDefault
 
-  securityContext: {}
-    # capabilities:
-    #   drop:
-    #   - ALL
-    # readOnlyRootFilesystem: true
-    # runAsNonRoot: true
-    # runAsUser: 1000
+  # Container-level security context. Restricted Pod Security Standard compliant by
+  # default. `readOnlyRootFilesystem: true` is intentionally not set — opt in per
+  # consumer once the image is confirmed to need no writable root filesystem.
+  securityContext:
+    allowPrivilegeEscalation: false
+    capabilities:
+      drop:
+        - ALL
+    runAsNonRoot: true
+    seccompProfile:
+      type: RuntimeDefault
 
   # Allow to set a different service account for the pod
   # If not defined, the postgres cluster service account will be used
@@ -178,16 +186,24 @@ events:
   # For more information checkout: https://kubernetes.io/docs/concepts/overview/working-with-objects/labels/
   podLabels: {}
 
-  podSecurityContext: {}
-    # fsGroup: 2000
+  # Pod-level security context. Restricted Pod Security Standard compliant by default;
+  # override to add e.g. `fsGroup` or a numeric `runAsUser` if a consumer needs it.
+  podSecurityContext:
+    runAsNonRoot: true
+    seccompProfile:
+      type: RuntimeDefault
 
-  securityContext: {}
-    # capabilities:
-    #   drop:
-    #   - ALL
-    # readOnlyRootFilesystem: true
-    # runAsNonRoot: true
-    # runAsUser: 1000
+  # Container-level security context. Restricted Pod Security Standard compliant by
+  # default. `readOnlyRootFilesystem: true` is intentionally not set — opt in per
+  # consumer once the image is confirmed to need no writable root filesystem.
+  securityContext:
+    allowPrivilegeEscalation: false
+    capabilities:
+      drop:
+        - ALL
+    runAsNonRoot: true
+    seccompProfile:
+      type: RuntimeDefault
 
   # Allow to set a different service account for the pod
   # If not defined, the postgres cluster service account will be used
